@@ -1,26 +1,26 @@
 {
-  "last_update": "2026-12-14T20:00:39.672Z",
+  "last_update": "2026-12-15T08:01:09.009Z",
   "last_digest_at": "2026-12-12T08:00:48.207Z",
   "index_last_update": "2026-12-14T09:00:02.180Z",
   "index_queue_cursor": 518,
   "total_sites": 461,
-  "alive_count": 442,
-  "failed_count": 19,
+  "alive_count": 441,
+  "failed_count": 20,
   "data": [
     {
       "url": "https://winbeastcasino.gb.net",
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 646,
+      "duration": 367,
       "dns": {
         "ns": [
           "nina.ns.cloudflare.com",
           "rodney.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.194.41",
-          "104.21.84.145"
+          "104.21.84.145",
+          "172.67.194.41"
         ],
         "ok": true,
         "error": null
@@ -199,7 +199,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 316,
+      "duration": 508,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -386,7 +386,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 641,
+      "duration": 238,
       "dns": {
         "ns": [
           "gannon.ns.cloudflare.com",
@@ -400,7 +400,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 75,
+        "daysLeft": 74,
         "validTo": "2027-02-26T23:28:48.000Z",
         "error": null
       },
@@ -573,7 +573,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 370,
+      "duration": 335,
       "dns": {
         "ns": [
           "karina.ns.cloudflare.com",
@@ -587,7 +587,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 75,
+        "daysLeft": 74,
         "validTo": "2027-02-27T04:53:36.000Z",
         "error": null
       },
@@ -760,15 +760,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 281,
+      "duration": 394,
       "dns": {
         "ns": [
           "pedro.ns.cloudflare.com",
           "sloan.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
@@ -961,7 +961,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 605,
+      "duration": 248,
       "dns": {
         "ns": [
           "darwin.ns.cloudflare.com",
@@ -1148,7 +1148,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 386,
+      "duration": 529,
       "dns": {
         "ns": [
           "riya.ns.cloudflare.com",
@@ -1335,15 +1335,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 571,
+      "duration": 320,
       "dns": {
         "ns": [
           "lochlan.ns.cloudflare.com",
           "ollie.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
@@ -1524,15 +1524,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 631,
+      "duration": 513,
       "dns": {
         "ns": [
           "ashton.ns.cloudflare.com",
           "paloma.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
@@ -1711,7 +1711,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 288,
+      "duration": 597,
       "dns": {
         "ns": [
           "colette.ns.cloudflare.com",
@@ -1927,15 +1927,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 333,
+      "duration": 575,
       "dns": {
         "ns": [
           "carter.ns.cloudflare.com",
           "liberty.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
@@ -2114,15 +2114,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 386,
+      "duration": 477,
       "dns": {
         "ns": [
           "buck.ns.cloudflare.com",
           "diana.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.14.80",
-          "172.67.202.169"
+          "172.67.202.169",
+          "104.21.14.80"
         ],
         "ok": true,
         "error": null
@@ -2301,7 +2301,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 573,
+      "duration": 235,
       "dns": {
         "ns": [
           "amir.ns.cloudflare.com",
@@ -2315,7 +2315,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 76,
+        "daysLeft": 75,
         "validTo": "2027-02-28T02:19:05.000Z",
         "error": null
       },
@@ -2517,15 +2517,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 330,
+      "duration": 617,
       "dns": {
         "ns": [
           "karina.ns.cloudflare.com",
           "randy.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
@@ -2704,21 +2704,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 458,
+      "duration": 371,
       "dns": {
         "ns": [
           "pedro.ns.cloudflare.com",
           "sloan.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.186.51",
-          "104.21.92.41"
+          "104.21.92.41",
+          "172.67.186.51"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 76,
+        "daysLeft": 75,
         "validTo": "2027-02-27T21:01:21.000Z",
         "error": null
       },
@@ -2891,7 +2891,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 439,
+      "duration": 445,
       "dns": {
         "ns": [
           "alexis.ns.cloudflare.com",
@@ -3107,21 +3107,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 478,
+      "duration": 455,
       "dns": {
         "ns": [
           "betty.ns.cloudflare.com",
           "carl.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.166.209",
-          "104.21.41.191"
+          "104.21.41.191",
+          "172.67.166.209"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 76,
+        "daysLeft": 75,
         "validTo": "2027-02-28T07:38:24.000Z",
         "error": null
       },
@@ -3294,15 +3294,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 579,
+      "duration": 571,
       "dns": {
         "ns": [
           "lochlan.ns.cloudflare.com",
           "ollie.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.170.78",
-          "104.21.71.91"
+          "104.21.71.91",
+          "172.67.170.78"
         ],
         "ok": true,
         "error": null
@@ -3481,15 +3481,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 416,
+      "duration": 420,
       "dns": {
         "ns": [
           "ashton.ns.cloudflare.com",
           "paloma.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.79.8",
-          "172.67.139.79"
+          "172.67.139.79",
+          "104.21.79.8"
         ],
         "ok": true,
         "error": null
@@ -3697,21 +3697,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 507,
+      "duration": 357,
       "dns": {
         "ns": [
           "nina.ns.cloudflare.com",
           "rodney.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 76,
+        "daysLeft": 75,
         "validTo": "2027-02-27T20:37:51.000Z",
         "error": null
       },
@@ -3884,21 +3884,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 680,
+      "duration": 669,
       "dns": {
         "ns": [
           "buck.ns.cloudflare.com",
           "diana.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.49.167",
-          "172.67.164.251"
+          "172.67.164.251",
+          "104.21.49.167"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 76,
+        "daysLeft": 75,
         "validTo": "2027-02-27T21:17:58.000Z",
         "error": null
       },
@@ -4071,21 +4071,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 428,
+      "duration": 459,
       "dns": {
         "ns": [
           "gannon.ns.cloudflare.com",
           "stevie.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.193.67",
-          "104.21.20.174"
+          "104.21.20.174",
+          "172.67.193.67"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 76,
+        "daysLeft": 75,
         "validTo": "2027-02-28T03:28:07.000Z",
         "error": null
       },
@@ -4258,7 +4258,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 485,
+      "duration": 406,
       "dns": {
         "ns": [
           "karina.ns.cloudflare.com",
@@ -4445,7 +4445,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 426,
+      "duration": 380,
       "dns": {
         "ns": [
           "pedro.ns.cloudflare.com",
@@ -4646,21 +4646,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 604,
+      "duration": 563,
       "dns": {
         "ns": [
           "darwin.ns.cloudflare.com",
           "shaz.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 76,
+        "daysLeft": 75,
         "validTo": "2027-02-28T00:45:44.000Z",
         "error": null
       },
@@ -4862,7 +4862,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 659,
+      "duration": 577,
       "dns": {
         "ns": [
           "riya.ns.cloudflare.com",
@@ -5049,7 +5049,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 389,
+      "duration": 224,
       "dns": {
         "ns": [
           "lochlan.ns.cloudflare.com",
@@ -5236,15 +5236,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 387,
+      "duration": 183,
       "dns": {
         "ns": [
           "ashton.ns.cloudflare.com",
           "paloma.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.165.71",
-          "104.21.57.181"
+          "104.21.57.181",
+          "172.67.165.71"
         ],
         "ok": true,
         "error": null
@@ -5423,15 +5423,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 568,
+      "duration": 569,
       "dns": {
         "ns": [
           "nina.ns.cloudflare.com",
           "rodney.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
@@ -5624,15 +5624,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 634,
+      "duration": 214,
       "dns": {
         "ns": [
           "carter.ns.cloudflare.com",
           "liberty.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.95.25",
-          "172.67.169.74"
+          "172.67.169.74",
+          "104.21.95.25"
         ],
         "ok": true,
         "error": null
@@ -5825,7 +5825,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 632,
+      "duration": 430,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -6026,15 +6026,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 565,
+      "duration": 433,
       "dns": {
         "ns": [
           "elisabeth.ns.cloudflare.com",
           "maxim.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.47.139",
-          "172.67.171.78"
+          "172.67.171.78",
+          "104.21.47.139"
         ],
         "ok": true,
         "error": null
@@ -6213,15 +6213,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 357,
+      "duration": 336,
       "dns": {
         "ns": [
           "ashton.ns.cloudflare.com",
           "paloma.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.33.57",
-          "172.67.159.28"
+          "172.67.159.28",
+          "104.21.33.57"
         ],
         "ok": true,
         "error": null
@@ -6386,15 +6386,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 318,
+      "duration": 483,
       "dns": {
         "ns": [
           "colette.ns.cloudflare.com",
           "santino.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.36.24",
-          "172.67.184.51"
+          "172.67.184.51",
+          "104.21.36.24"
         ],
         "ok": true,
         "error": null
@@ -6587,15 +6587,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 482,
+      "duration": 379,
       "dns": {
         "ns": [
           "carter.ns.cloudflare.com",
           "liberty.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
@@ -6774,7 +6774,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 354,
+      "duration": 380,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -6788,7 +6788,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 72,
+        "daysLeft": 71,
         "validTo": "2027-02-23T22:00:00.000Z",
         "error": null
       },
@@ -6975,21 +6975,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 564,
+      "duration": 591,
       "dns": {
         "ns": [
           "elisabeth.ns.cloudflare.com",
           "maxim.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 83,
+        "daysLeft": 82,
         "validTo": "2027-03-07T05:33:12.000Z",
         "error": null
       },
@@ -7148,21 +7148,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 408,
+      "duration": 273,
       "dns": {
         "ns": [
           "ashton.ns.cloudflare.com",
           "paloma.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.219.16",
-          "104.21.78.87"
+          "104.21.78.87",
+          "172.67.219.16"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 83,
+        "daysLeft": 82,
         "validTo": "2027-03-07T01:19:41.000Z",
         "error": null
       },
@@ -7350,21 +7350,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 229,
+      "duration": 401,
       "dns": {
         "ns": [
           "nina.ns.cloudflare.com",
           "rodney.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.222.160",
-          "104.21.46.24"
+          "104.21.46.24",
+          "172.67.222.160"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 83,
+        "daysLeft": 82,
         "validTo": "2027-03-06T22:32:15.000Z",
         "error": null
       },
@@ -7537,7 +7537,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 449,
+      "duration": 302,
       "dns": {
         "ns": [
           "carter.ns.cloudflare.com",
@@ -7551,7 +7551,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 83,
+        "daysLeft": 82,
         "validTo": "2027-03-07T01:18:37.000Z",
         "error": null
       },
@@ -7724,21 +7724,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 419,
+      "duration": 571,
       "dns": {
         "ns": [
           "gannon.ns.cloudflare.com",
           "stevie.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.165.128",
-          "104.21.65.196"
+          "104.21.65.196",
+          "172.67.165.128"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 85,
+        "daysLeft": 84,
         "validTo": "2027-03-09T01:14:49.000Z",
         "error": null
       },
@@ -7911,7 +7911,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 385,
+      "duration": 457,
       "dns": {
         "ns": [
           "karina.ns.cloudflare.com",
@@ -8113,15 +8113,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 583,
+      "duration": 238,
       "dns": {
         "ns": [
           "betty.ns.cloudflare.com",
           "carl.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
@@ -8286,7 +8286,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 292,
+      "duration": 569,
       "dns": {
         "ns": [
           "elisabeth.ns.cloudflare.com",
@@ -8300,7 +8300,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 85,
+        "daysLeft": 84,
         "validTo": "2027-03-08T23:04:19.000Z",
         "error": null
       },
@@ -8488,7 +8488,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 368,
+      "duration": 567,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -8502,7 +8502,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 85,
+        "daysLeft": 84,
         "validTo": "2027-03-08T21:58:21.000Z",
         "error": null
       },
@@ -8690,7 +8690,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 564,
+      "duration": 257,
       "dns": {
         "ns": [
           "nina.ns.cloudflare.com",
@@ -8877,15 +8877,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 560,
+      "duration": 332,
       "dns": {
         "ns": [
           "carter.ns.cloudflare.com",
           "liberty.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.43.42",
-          "172.67.218.227"
+          "172.67.218.227",
+          "104.21.43.42"
         ],
         "ok": true,
         "error": null
@@ -9064,7 +9064,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 582,
+      "duration": 425,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -9078,7 +9078,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 85,
+        "daysLeft": 84,
         "validTo": "2027-03-09T04:42:10.000Z",
         "error": null
       },
@@ -9251,21 +9251,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 389,
+      "duration": 710,
       "dns": {
         "ns": [
           "amir.ns.cloudflare.com",
           "zoe.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.3.179",
-          "172.67.153.151"
+          "172.67.153.151",
+          "104.21.3.179"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 85,
+        "daysLeft": 84,
         "validTo": "2027-03-09T03:16:38.000Z",
         "error": null
       },
@@ -9453,7 +9453,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 431,
+      "duration": 390,
       "dns": {
         "ns": [
           "karina.ns.cloudflare.com",
@@ -9641,7 +9641,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 334,
+      "duration": 569,
       "dns": {
         "ns": [
           "betty.ns.cloudflare.com",
@@ -9655,7 +9655,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 85,
+        "daysLeft": 84,
         "validTo": "2027-03-09T06:35:17.000Z",
         "error": null
       },
@@ -9828,15 +9828,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 260,
+      "duration": 544,
       "dns": {
         "ns": [
           "lochlan.ns.cloudflare.com",
           "ollie.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
@@ -10015,15 +10015,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 330,
+      "duration": 175,
       "dns": {
         "ns": [
           "ashton.ns.cloudflare.com",
           "paloma.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.211.100",
-          "104.21.83.40"
+          "104.21.83.40",
+          "172.67.211.100"
         ],
         "ok": true,
         "error": null
@@ -10217,7 +10217,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 212,
+      "duration": 294,
       "dns": {
         "ns": [
           "lochlan.ns.cloudflare.com",
@@ -10404,21 +10404,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 344,
+      "duration": 246,
       "dns": {
         "ns": [
           "ashton.ns.cloudflare.com",
           "paloma.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.188.202",
-          "104.21.49.24"
+          "104.21.49.24",
+          "172.67.188.202"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T06:24:39.000Z",
         "error": null
       },
@@ -10606,15 +10606,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 483,
+      "duration": 258,
       "dns": {
         "ns": [
           "nina.ns.cloudflare.com",
           "rodney.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
@@ -10793,7 +10793,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 377,
+      "duration": 493,
       "dns": {
         "ns": [
           "carter.ns.cloudflare.com",
@@ -10995,21 +10995,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 217,
+      "duration": 562,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
           "mack.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T01:33:41.000Z",
         "error": null
       },
@@ -11182,21 +11182,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 558,
+      "duration": 307,
       "dns": {
         "ns": [
           "amir.ns.cloudflare.com",
           "zoe.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T04:51:28.000Z",
         "error": null
       },
@@ -11384,21 +11384,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 584,
+      "duration": 176,
       "dns": {
         "ns": [
           "karina.ns.cloudflare.com",
           "randy.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.51.114",
-          "172.67.179.131"
+          "172.67.179.131",
+          "104.21.51.114"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T02:52:38.000Z",
         "error": null
       },
@@ -11571,21 +11571,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 275,
+      "duration": 564,
       "dns": {
         "ns": [
           "betty.ns.cloudflare.com",
           "carl.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.199.35",
-          "104.21.21.148"
+          "104.21.21.148",
+          "172.67.199.35"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T01:23:21.000Z",
         "error": null
       },
@@ -11773,7 +11773,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 660,
+      "duration": 329,
       "dns": {
         "ns": [
           "lochlan.ns.cloudflare.com",
@@ -11787,7 +11787,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T04:48:22.000Z",
         "error": null
       },
@@ -11960,7 +11960,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 568,
+      "duration": 266,
       "dns": {
         "ns": [
           "ashton.ns.cloudflare.com",
@@ -11974,7 +11974,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T00:35:41.000Z",
         "error": null
       },
@@ -12147,7 +12147,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 401,
+      "duration": 404,
       "dns": {
         "ns": [
           "nina.ns.cloudflare.com",
@@ -12161,7 +12161,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T05:07:35.000Z",
         "error": null
       },
@@ -12349,7 +12349,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 286,
+      "duration": 573,
       "dns": {
         "ns": [
           "carter.ns.cloudflare.com",
@@ -12363,7 +12363,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T02:38:34.000Z",
         "error": null
       },
@@ -12551,7 +12551,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 456,
+      "duration": 485,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -12738,21 +12738,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 531,
+      "duration": 312,
       "dns": {
         "ns": [
           "gannon.ns.cloudflare.com",
           "stevie.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.162.231",
-          "104.21.74.209"
+          "104.21.74.209",
+          "172.67.162.231"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 42,
+        "daysLeft": 41,
         "validTo": "2027-01-24T22:54:37.000Z",
         "error": null
       },
@@ -12954,7 +12954,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T00:33:02.000Z",
         "error": null
       },
@@ -13142,21 +13142,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 545,
+      "duration": 371,
       "dns": {
         "ns": [
           "riya.ns.cloudflare.com",
           "sergi.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.167.251",
-          "104.21.74.58"
+          "104.21.74.58",
+          "172.67.167.251"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-23T21:45:23.000Z",
         "error": null
       },
@@ -13344,7 +13344,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 347,
+      "duration": 450,
       "dns": {
         "ns": [
           "lochlan.ns.cloudflare.com",
@@ -13358,7 +13358,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T02:55:25.000Z",
         "error": null
       },
@@ -13546,21 +13546,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 348,
+      "duration": 429,
       "dns": {
         "ns": [
           "ashton.ns.cloudflare.com",
           "paloma.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.32.1",
-          "104.21.16.1"
+          "104.21.16.1",
+          "104.21.32.1"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T04:47:28.000Z",
         "error": null
       },
@@ -13748,7 +13748,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 348,
+      "duration": 385,
       "dns": {
         "ns": [
           "nina.ns.cloudflare.com",
@@ -13762,7 +13762,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T05:22:17.000Z",
         "error": null
       },
@@ -13950,7 +13950,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 547,
+      "duration": 553,
       "dns": {
         "ns": [
           "carter.ns.cloudflare.com",
@@ -13964,7 +13964,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T00:51:32.000Z",
         "error": null
       },
@@ -14137,7 +14137,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 400,
+      "duration": 429,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -14339,21 +14339,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 628,
+      "duration": 473,
       "dns": {
         "ns": [
           "gannon.ns.cloudflare.com",
           "stevie.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T04:34:30.000Z",
         "error": null
       },
@@ -14541,15 +14541,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 199,
+      "duration": 559,
       "dns": {
         "ns": [
           "karina.ns.cloudflare.com",
           "randy.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.7.79",
-          "172.67.135.226"
+          "172.67.135.226",
+          "104.21.7.79"
         ],
         "ok": true,
         "error": null
@@ -14743,7 +14743,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 324,
+      "duration": 295,
       "dns": {
         "ns": [
           "betty.ns.cloudflare.com",
@@ -14757,7 +14757,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T02:37:22.000Z",
         "error": null
       },
@@ -14930,7 +14930,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 280,
+      "duration": 321,
       "dns": {
         "ns": [
           "elisabeth.ns.cloudflare.com",
@@ -14944,7 +14944,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T01:33:33.000Z",
         "error": null
       },
@@ -15132,21 +15132,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 295,
+      "duration": 565,
       "dns": {
         "ns": [
           "ashton.ns.cloudflare.com",
           "paloma.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.74.198",
-          "172.67.206.55"
+          "172.67.206.55",
+          "104.21.74.198"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T01:22:15.000Z",
         "error": null
       },
@@ -15334,21 +15334,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 600,
+      "duration": 249,
       "dns": {
         "ns": [
           "nina.ns.cloudflare.com",
           "rodney.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T02:35:35.000Z",
         "error": null
       },
@@ -15521,7 +15521,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 671,
+      "duration": 310,
       "dns": {
         "ns": [
           "carter.ns.cloudflare.com",
@@ -15708,7 +15708,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 464,
+      "duration": 197,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -15896,21 +15896,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 477,
+      "duration": 557,
       "dns": {
         "ns": [
           "amir.ns.cloudflare.com",
           "zoe.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T04:06:47.000Z",
         "error": null
       },
@@ -16083,7 +16083,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 595,
+      "duration": 385,
       "dns": {
         "ns": [
           "karina.ns.cloudflare.com",
@@ -16097,7 +16097,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T01:50:16.000Z",
         "error": null
       },
@@ -16270,7 +16270,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 588,
+      "duration": 182,
       "dns": {
         "ns": [
           "betty.ns.cloudflare.com",
@@ -16284,7 +16284,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T05:06:43.000Z",
         "error": null
       },
@@ -16472,7 +16472,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 222,
+      "duration": 395,
       "dns": {
         "ns": [
           "elisabeth.ns.cloudflare.com",
@@ -16486,7 +16486,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-23T22:10:20.000Z",
         "error": null
       },
@@ -16674,7 +16674,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 699,
+      "duration": 490,
       "dns": {
         "ns": [
           "ashton.ns.cloudflare.com",
@@ -16861,7 +16861,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 414,
+      "duration": 458,
       "dns": {
         "ns": [
           "nina.ns.cloudflare.com",
@@ -17049,7 +17049,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 447,
+      "duration": 668,
       "dns": {
         "ns": [
           "autumn.ns.cloudflare.com",
@@ -17237,21 +17237,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 604,
+      "duration": 235,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
           "mack.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T00:40:43.000Z",
         "error": null
       },
@@ -17424,7 +17424,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 310,
+      "duration": 566,
       "dns": {
         "ns": [
           "gannon.ns.cloudflare.com",
@@ -17438,7 +17438,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T05:34:58.000Z",
         "error": null
       },
@@ -17626,7 +17626,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 373,
+      "duration": 178,
       "dns": {
         "ns": [
           "karina.ns.cloudflare.com",
@@ -17828,7 +17828,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 265,
+      "duration": 269,
       "dns": {
         "ns": [
           "riya.ns.cloudflare.com",
@@ -17842,7 +17842,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T06:38:41.000Z",
         "error": null
       },
@@ -18044,15 +18044,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 322,
+      "duration": 443,
       "dns": {
         "ns": [
           "lochlan.ns.cloudflare.com",
           "ollie.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.32.131",
-          "172.67.152.53"
+          "172.67.152.53",
+          "104.21.32.131"
         ],
         "ok": true,
         "error": null
@@ -18260,21 +18260,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 307,
+      "duration": 423,
       "dns": {
         "ns": [
           "ashton.ns.cloudflare.com",
           "paloma.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.32.1",
-          "104.21.16.1"
+          "104.21.16.1",
+          "104.21.32.1"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T04:35:27.000Z",
         "error": null
       },
@@ -18476,21 +18476,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 572,
+      "duration": 372,
       "dns": {
         "ns": [
           "nina.ns.cloudflare.com",
           "rodney.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T02:51:06.000Z",
         "error": null
       },
@@ -18692,15 +18692,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 471,
+      "duration": 568,
       "dns": {
         "ns": [
           "carter.ns.cloudflare.com",
           "liberty.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
@@ -18908,21 +18908,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 416,
+      "duration": 337,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
           "mack.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-23T22:07:02.000Z",
         "error": null
       },
@@ -19095,15 +19095,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 580,
+      "duration": 479,
       "dns": {
         "ns": [
           "gannon.ns.cloudflare.com",
           "stevie.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.179.144",
-          "104.21.35.205"
+          "104.21.35.205",
+          "172.67.179.144"
         ],
         "ok": true,
         "error": null
@@ -19311,21 +19311,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 591,
+      "duration": 552,
       "dns": {
         "ns": [
           "amos.ns.cloudflare.com",
           "sara.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.201.48",
-          "104.21.36.238"
+          "104.21.36.238",
+          "172.67.201.48"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T04:02:34.000Z",
         "error": null
       },
@@ -19498,21 +19498,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 296,
+      "duration": 178,
       "dns": {
         "ns": [
           "betty.ns.cloudflare.com",
           "carl.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.156.86",
-          "104.21.89.40"
+          "104.21.89.40",
+          "172.67.156.86"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-23T21:43:29.000Z",
         "error": null
       },
@@ -19714,21 +19714,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 259,
+      "duration": 352,
       "dns": {
         "ns": [
           "lochlan.ns.cloudflare.com",
           "ollie.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.32.41",
-          "172.67.182.202"
+          "172.67.182.202",
+          "104.21.32.41"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T04:04:38.000Z",
         "error": null
       },
@@ -19930,21 +19930,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 302,
+      "duration": 203,
       "dns": {
         "ns": [
           "ashton.ns.cloudflare.com",
           "paloma.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.145.100",
-          "104.21.63.111"
+          "104.21.63.111",
+          "172.67.145.100"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T05:06:54.000Z",
         "error": null
       },
@@ -20146,15 +20146,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 561,
+      "duration": 221,
       "dns": {
         "ns": [
           "colette.ns.cloudflare.com",
           "santino.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
@@ -20362,21 +20362,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 431,
+      "duration": 515,
       "dns": {
         "ns": [
           "carter.ns.cloudflare.com",
           "liberty.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T02:54:51.000Z",
         "error": null
       },
@@ -20549,21 +20549,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 256,
+      "duration": 302,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
           "mack.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T07:24:11.000Z",
         "error": null
       },
@@ -20765,7 +20765,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 462,
+      "duration": 563,
       "dns": {
         "ns": [
           "gannon.ns.cloudflare.com",
@@ -20779,7 +20779,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T06:24:24.000Z",
         "error": null
       },
@@ -20981,21 +20981,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 474,
+      "duration": 561,
       "dns": {
         "ns": [
           "karina.ns.cloudflare.com",
           "randy.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-23T23:58:47.000Z",
         "error": null
       },
@@ -21170,15 +21170,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 358,
+      "duration": 282,
       "dns": {
         "ns": [
           "betty.ns.cloudflare.com",
           "carl.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.60.44",
-          "172.67.191.118"
+          "172.67.191.118",
+          "104.21.60.44"
         ],
         "ok": true,
         "error": null
@@ -21386,21 +21386,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 347,
+      "duration": 312,
       "dns": {
         "ns": [
           "lochlan.ns.cloudflare.com",
           "ollie.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.201.119",
-          "104.21.76.219"
+          "104.21.76.219",
+          "172.67.201.119"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T01:32:45.000Z",
         "error": null
       },
@@ -21602,7 +21602,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 227,
+      "duration": 464,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -21616,7 +21616,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T04:46:00.000Z",
         "error": null
       },
@@ -21789,15 +21789,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 390,
+      "duration": 347,
       "dns": {
         "ns": [
           "nina.ns.cloudflare.com",
           "rodney.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.192.155",
-          "104.21.20.117"
+          "104.21.20.117",
+          "172.67.192.155"
         ],
         "ok": true,
         "error": null
@@ -21976,7 +21976,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 418,
+      "duration": 281,
       "dns": {
         "ns": [
           "carter.ns.cloudflare.com",
@@ -21990,7 +21990,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T01:53:21.000Z",
         "error": null
       },
@@ -22163,7 +22163,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 297,
+      "duration": 232,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -22177,7 +22177,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T03:59:50.000Z",
         "error": null
       },
@@ -22350,21 +22350,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 357,
+      "duration": 423,
       "dns": {
         "ns": [
           "gannon.ns.cloudflare.com",
           "stevie.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-23T22:07:56.000Z",
         "error": null
       },
@@ -22537,7 +22537,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 394,
+      "duration": 388,
       "dns": {
         "ns": [
           "karina.ns.cloudflare.com",
@@ -22551,7 +22551,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T00:29:13.000Z",
         "error": null
       },
@@ -22753,7 +22753,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 670,
+      "duration": 574,
       "dns": {
         "ns": [
           "riya.ns.cloudflare.com",
@@ -22767,7 +22767,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T04:15:25.000Z",
         "error": null
       },
@@ -22969,21 +22969,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 469,
+      "duration": 516,
       "dns": {
         "ns": [
           "lochlan.ns.cloudflare.com",
           "ollie.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T00:22:44.000Z",
         "error": null
       },
@@ -23185,15 +23185,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 425,
+      "duration": 416,
       "dns": {
         "ns": [
           "ashton.ns.cloudflare.com",
           "paloma.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.85.142",
-          "172.67.206.167"
+          "172.67.206.167",
+          "104.21.85.142"
         ],
         "ok": true,
         "error": null
@@ -23401,7 +23401,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 560,
+      "duration": 365,
       "dns": {
         "ns": [
           "nina.ns.cloudflare.com",
@@ -23602,7 +23602,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 578,
+      "duration": 548,
       "dns": {
         "ns": [
           "carter.ns.cloudflare.com",
@@ -23616,7 +23616,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T04:49:07.000Z",
         "error": null
       },
@@ -23803,7 +23803,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 613,
+      "duration": 447,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -23817,7 +23817,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T02:38:08.000Z",
         "error": null
       },
@@ -24004,7 +24004,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 404,
+      "duration": 547,
       "dns": {
         "ns": [
           "gannon.ns.cloudflare.com",
@@ -24220,21 +24220,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 554,
+      "duration": 632,
       "dns": {
         "ns": [
           "karina.ns.cloudflare.com",
           "randy.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 41,
+        "daysLeft": 40,
         "validTo": "2027-01-24T05:09:57.000Z",
         "error": null
       },
@@ -24436,15 +24436,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 548,
+      "duration": 360,
       "dns": {
         "ns": [
           "betty.ns.cloudflare.com",
           "carl.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
@@ -24652,7 +24652,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 186,
+      "duration": 385,
       "dns": {
         "ns": [
           "elisabeth.ns.cloudflare.com",
@@ -24839,7 +24839,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 356,
+      "duration": 561,
       "dns": {
         "ns": [
           "ashton.ns.cloudflare.com",
@@ -25026,7 +25026,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 354,
+      "duration": 224,
       "dns": {
         "ns": [
           "carter.ns.cloudflare.com",
@@ -25213,7 +25213,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 275,
+      "duration": 258,
       "dns": {
         "ns": [
           "nina.ns.cloudflare.com",
@@ -25227,7 +25227,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 54,
+        "daysLeft": 53,
         "validTo": "2027-02-06T07:16:51.000Z",
         "error": null
       },
@@ -25429,15 +25429,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 282,
+      "duration": 191,
       "dns": {
         "ns": [
           "lochlan.ns.cloudflare.com",
           "ollie.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
@@ -25630,7 +25630,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 232,
+      "duration": 271,
       "dns": {
         "ns": [
           "ashton.ns.cloudflare.com",
@@ -25644,7 +25644,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 72,
+        "daysLeft": 71,
         "validTo": "2027-02-24T01:29:16.000Z",
         "error": null
       },
@@ -25831,15 +25831,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 488,
+      "duration": 570,
       "dns": {
         "ns": [
           "colette.ns.cloudflare.com",
           "santino.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.175.189",
-          "104.21.40.45"
+          "104.21.40.45",
+          "172.67.175.189"
         ],
         "ok": true,
         "error": null
@@ -26047,7 +26047,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 345,
+      "duration": 289,
       "dns": {
         "ns": [
           "carter.ns.cloudflare.com",
@@ -26061,7 +26061,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 72,
+        "daysLeft": 71,
         "validTo": "2027-02-24T04:19:59.000Z",
         "error": null
       },
@@ -26248,15 +26248,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 430,
+      "duration": 185,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
           "mack.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
@@ -26449,15 +26449,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 355,
+      "duration": 281,
       "dns": {
         "ns": [
           "gannon.ns.cloudflare.com",
           "stevie.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.128.84",
-          "104.21.0.220"
+          "104.21.0.220",
+          "172.67.128.84"
         ],
         "ok": true,
         "error": null
@@ -26650,15 +26650,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 481,
+      "duration": 268,
       "dns": {
         "ns": [
           "lochlan.ns.cloudflare.com",
           "ollie.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
@@ -26866,7 +26866,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 512,
+      "duration": 452,
       "dns": {
         "ns": [
           "amos.ns.cloudflare.com",
@@ -26880,7 +26880,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 67,
+        "daysLeft": 66,
         "validTo": "2027-02-18T20:45:04.000Z",
         "error": null
       },
@@ -27053,21 +27053,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 414,
+      "duration": 382,
       "dns": {
         "ns": [
           "betty.ns.cloudflare.com",
           "carl.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 67,
+        "daysLeft": 66,
         "validTo": "2027-02-19T03:25:02.000Z",
         "error": null
       },
@@ -27240,7 +27240,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 460,
+      "duration": 273,
       "dns": {
         "ns": [
           "ashton.ns.cloudflare.com",
@@ -27427,7 +27427,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 500,
+      "duration": 566,
       "dns": {
         "ns": [
           "colette.ns.cloudflare.com",
@@ -27614,7 +27614,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 313,
+      "duration": 565,
       "dns": {
         "ns": [
           "autumn.ns.cloudflare.com",
@@ -27628,7 +27628,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 67,
+        "daysLeft": 66,
         "validTo": "2027-02-19T01:20:41.000Z",
         "error": null
       },
@@ -27830,15 +27830,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 588,
+      "duration": 471,
       "dns": {
         "ns": [
           "amir.ns.cloudflare.com",
           "zoe.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
@@ -28017,7 +28017,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 358,
+      "duration": 371,
       "dns": {
         "ns": [
           "karina.ns.cloudflare.com",
@@ -28218,21 +28218,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 519,
+      "duration": 429,
       "dns": {
         "ns": [
           "buck.ns.cloudflare.com",
           "diana.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 67,
+        "daysLeft": 66,
         "validTo": "2027-02-19T07:23:31.000Z",
         "error": null
       },
@@ -28419,7 +28419,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 273,
+      "duration": 449,
       "dns": {
         "ns": [
           "gannon.ns.cloudflare.com",
@@ -28606,15 +28606,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 554,
+      "duration": 605,
       "dns": {
         "ns": [
           "amos.ns.cloudflare.com",
           "sara.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.151.209",
-          "104.21.72.154"
+          "104.21.72.154",
+          "172.67.151.209"
         ],
         "ok": true,
         "error": null
@@ -28822,15 +28822,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 691,
+      "duration": 554,
       "dns": {
         "ns": [
           "riya.ns.cloudflare.com",
           "sergi.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
@@ -29009,15 +29009,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 416,
+      "duration": 340,
       "dns": {
         "ns": [
           "lochlan.ns.cloudflare.com",
           "ollie.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
@@ -29210,7 +29210,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 586,
+      "duration": 599,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -29224,7 +29224,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 67,
+        "daysLeft": 66,
         "validTo": "2027-02-18T21:43:49.000Z",
         "error": null
       },
@@ -29411,21 +29411,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 217,
+      "duration": 321,
       "dns": {
         "ns": [
           "nina.ns.cloudflare.com",
           "rodney.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.131.43",
-          "104.21.3.203"
+          "104.21.3.203",
+          "172.67.131.43"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 67,
+        "daysLeft": 66,
         "validTo": "2027-02-18T20:30:18.000Z",
         "error": null
       },
@@ -29612,7 +29612,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 576,
+      "duration": 481,
       "dns": {
         "ns": [
           "carter.ns.cloudflare.com",
@@ -29626,7 +29626,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 67,
+        "daysLeft": 66,
         "validTo": "2027-02-18T23:15:53.000Z",
         "error": null
       },
@@ -29813,7 +29813,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 445,
+      "duration": 297,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -30000,7 +30000,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 705,
+      "duration": 575,
       "dns": {
         "ns": [
           "amir.ns.cloudflare.com",
@@ -30014,7 +30014,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 67,
+        "daysLeft": 66,
         "validTo": "2027-02-19T03:49:39.000Z",
         "error": null
       },
@@ -30216,15 +30216,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 397,
+      "duration": 229,
       "dns": {
         "ns": [
           "amos.ns.cloudflare.com",
           "sara.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
@@ -30418,15 +30418,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 330,
+      "duration": 240,
       "dns": {
         "ns": [
           "betty.ns.cloudflare.com",
           "carl.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.60.3",
-          "172.67.186.162"
+          "172.67.186.162",
+          "104.21.60.3"
         ],
         "ok": true,
         "error": null
@@ -30605,7 +30605,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 684,
+      "duration": 603,
       "dns": {
         "ns": [
           "elisabeth.ns.cloudflare.com",
@@ -30821,7 +30821,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 211,
+      "duration": 360,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -31037,7 +31037,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 430,
+      "duration": 558,
       "dns": {
         "ns": [
           "nina.ns.cloudflare.com",
@@ -31224,7 +31224,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 666,
+      "duration": 662,
       "dns": {
         "ns": [
           "autumn.ns.cloudflare.com",
@@ -31411,7 +31411,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 372,
+      "duration": 392,
       "dns": {
         "ns": [
           "betty.ns.cloudflare.com",
@@ -31598,21 +31598,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 289,
+      "duration": 407,
       "dns": {
         "ns": [
           "elisabeth.ns.cloudflare.com",
           "maxim.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.198.171",
-          "104.21.68.213"
+          "104.21.68.213",
+          "172.67.198.171"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 67,
+        "daysLeft": 66,
         "validTo": "2027-02-19T02:23:39.000Z",
         "error": null
       },
@@ -31799,7 +31799,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 362,
+      "duration": 276,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -32000,7 +32000,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 332,
+      "duration": 420,
       "dns": {
         "ns": [
           "colette.ns.cloudflare.com",
@@ -32014,7 +32014,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 67,
+        "daysLeft": 66,
         "validTo": "2027-02-18T21:42:54.000Z",
         "error": null
       },
@@ -32201,7 +32201,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 273,
+      "duration": 369,
       "dns": {
         "ns": [
           "carter.ns.cloudflare.com",
@@ -32388,7 +32388,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 790,
+      "duration": 262,
       "dns": {
         "ns": [
           "buck.ns.cloudflare.com",
@@ -32402,7 +32402,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 67,
+        "daysLeft": 66,
         "validTo": "2027-02-19T01:35:04.000Z",
         "error": null
       },
@@ -32604,15 +32604,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 523,
+      "duration": 449,
       "dns": {
         "ns": [
           "amir.ns.cloudflare.com",
           "zoe.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
@@ -32791,21 +32791,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 507,
+      "duration": 391,
       "dns": {
         "ns": [
           "karina.ns.cloudflare.com",
           "randy.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.47.252",
-          "172.67.174.219"
+          "172.67.174.219",
+          "104.21.47.252"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 67,
+        "daysLeft": 66,
         "validTo": "2027-02-19T02:44:43.000Z",
         "error": null
       },
@@ -32979,7 +32979,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 317,
+      "duration": 557,
       "dns": {
         "ns": [
           "betty.ns.cloudflare.com",
@@ -33195,21 +33195,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 717,
+      "duration": 273,
       "dns": {
         "ns": [
           "lochlan.ns.cloudflare.com",
           "ollie.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 67,
+        "daysLeft": 66,
         "validTo": "2027-02-18T20:20:18.000Z",
         "error": null
       },
@@ -33411,21 +33411,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 406,
+      "duration": 499,
       "dns": {
         "ns": [
           "ashton.ns.cloudflare.com",
           "paloma.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.86.162",
-          "172.67.221.191"
+          "172.67.221.191",
+          "104.21.86.162"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 67,
+        "daysLeft": 66,
         "validTo": "2027-02-19T06:56:24.000Z",
         "error": null
       },
@@ -33598,15 +33598,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 671,
+      "duration": 461,
       "dns": {
         "ns": [
           "colette.ns.cloudflare.com",
           "santino.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.189.105",
-          "104.21.65.82"
+          "104.21.65.82",
+          "172.67.189.105"
         ],
         "ok": true,
         "error": null
@@ -33785,7 +33785,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 750,
+      "duration": 612,
       "dns": {
         "ns": [
           "autumn.ns.cloudflare.com",
@@ -33799,7 +33799,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 67,
+        "daysLeft": 66,
         "validTo": "2027-02-18T22:08:19.000Z",
         "error": null
       },
@@ -33986,21 +33986,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 570,
+      "duration": 322,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
           "mack.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 67,
+        "daysLeft": 66,
         "validTo": "2027-02-18T23:48:28.000Z",
         "error": null
       },
@@ -34173,21 +34173,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 646,
+      "duration": 551,
       "dns": {
         "ns": [
           "gannon.ns.cloudflare.com",
           "stevie.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.84.154",
-          "172.67.194.143"
+          "172.67.194.143",
+          "104.21.84.154"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 67,
+        "daysLeft": 66,
         "validTo": "2027-02-18T20:21:42.000Z",
         "error": null
       },
@@ -34360,15 +34360,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 567,
+      "duration": 329,
       "dns": {
         "ns": [
           "amos.ns.cloudflare.com",
           "sara.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
@@ -34547,15 +34547,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 271,
+      "duration": 520,
       "dns": {
         "ns": [
           "betty.ns.cloudflare.com",
           "carl.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
@@ -34748,21 +34748,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 508,
+      "duration": 318,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
           "will.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.82.103",
-          "172.67.200.41"
+          "172.67.200.41",
+          "104.21.82.103"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 67,
+        "daysLeft": 66,
         "validTo": "2027-02-19T00:24:30.000Z",
         "error": null
       },
@@ -34935,7 +34935,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 563,
+      "duration": 267,
       "dns": {
         "ns": [
           "nina.ns.cloudflare.com",
@@ -34949,7 +34949,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 68,
+        "daysLeft": 67,
         "validTo": "2027-02-20T00:25:58.000Z",
         "error": null
       },
@@ -35151,15 +35151,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 372,
+      "duration": 240,
       "dns": {
         "ns": [
           "carter.ns.cloudflare.com",
           "liberty.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
@@ -35367,21 +35367,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 266,
+      "duration": 243,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
           "mack.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.188.244",
-          "104.21.65.58"
+          "104.21.65.58",
+          "172.67.188.244"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 67,
+        "daysLeft": 66,
         "validTo": "2027-02-18T23:09:27.000Z",
         "error": null
       },
@@ -35568,7 +35568,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 272,
+      "duration": 452,
       "dns": {
         "ns": [
           "gannon.ns.cloudflare.com",
@@ -35582,7 +35582,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 67,
+        "daysLeft": 66,
         "validTo": "2027-02-18T23:33:53.000Z",
         "error": null
       },
@@ -35784,21 +35784,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 273,
+      "duration": 175,
       "dns": {
         "ns": [
           "karina.ns.cloudflare.com",
           "randy.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.32.1",
-          "104.21.16.1"
+          "104.21.16.1",
+          "104.21.32.1"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 73,
+        "daysLeft": 72,
         "validTo": "2027-02-25T02:14:21.000Z",
         "error": null
       },
@@ -35971,7 +35971,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 621,
+      "duration": 471,
       "dns": {
         "ns": [
           "liberty.ns.cloudflare.com",
@@ -35985,7 +35985,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 73,
+        "daysLeft": 72,
         "validTo": "2027-02-25T02:14:28.000Z",
         "error": null
       },
@@ -36158,7 +36158,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 505,
+      "duration": 444,
       "dns": {
         "ns": [
           "riya.ns.cloudflare.com",
@@ -36172,7 +36172,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 73,
+        "daysLeft": 72,
         "validTo": "2027-02-25T03:48:21.000Z",
         "error": null
       },
@@ -36345,7 +36345,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 392,
+      "duration": 570,
       "dns": {
         "ns": [
           "lochlan.ns.cloudflare.com",
@@ -36359,7 +36359,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 73,
+        "daysLeft": 72,
         "validTo": "2027-02-25T05:20:28.000Z",
         "error": null
       },
@@ -36546,21 +36546,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 197,
+      "duration": 271,
       "dns": {
         "ns": [
           "ashton.ns.cloudflare.com",
           "paloma.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 73,
+        "daysLeft": 72,
         "validTo": "2027-02-25T05:57:07.000Z",
         "error": null
       },
@@ -36747,15 +36747,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 507,
+      "duration": 237,
       "dns": {
         "ns": [
           "nina.ns.cloudflare.com",
           "rodney.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
@@ -36934,7 +36934,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 294,
+      "duration": 346,
       "dns": {
         "ns": [
           "autumn.ns.cloudflare.com",
@@ -37135,15 +37135,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 428,
+      "duration": 313,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
           "mack.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.138.222",
-          "104.21.86.253"
+          "104.21.86.253",
+          "172.67.138.222"
         ],
         "ok": true,
         "error": null
@@ -37322,21 +37322,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 425,
+      "duration": 444,
       "dns": {
         "ns": [
           "amir.ns.cloudflare.com",
           "zoe.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 73,
+        "daysLeft": 72,
         "validTo": "2027-02-25T05:05:18.000Z",
         "error": null
       },
@@ -37523,21 +37523,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 653,
+      "duration": 518,
       "dns": {
         "ns": [
           "karina.ns.cloudflare.com",
           "randy.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.194.182",
-          "104.21.20.224"
+          "104.21.20.224",
+          "172.67.194.182"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 73,
+        "daysLeft": 72,
         "validTo": "2027-02-24T22:04:04.000Z",
         "error": null
       },
@@ -37724,21 +37724,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 360,
+      "duration": 620,
       "dns": {
         "ns": [
           "alexis.ns.cloudflare.com",
           "candy.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.35.221",
-          "172.67.180.60"
+          "172.67.180.60",
+          "104.21.35.221"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 73,
+        "daysLeft": 72,
         "validTo": "2027-02-24T23:09:12.000Z",
         "error": null
       },
@@ -37925,21 +37925,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 1040,
+      "duration": 526,
       "dns": {
         "ns": [
           "betty.ns.cloudflare.com",
           "carl.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.16.1",
-          "104.21.32.1"
+          "104.21.32.1",
+          "104.21.16.1"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 73,
+        "daysLeft": 72,
         "validTo": "2027-02-25T04:18:42.000Z",
         "error": null
       },
@@ -38126,7 +38126,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 700,
+      "duration": 541,
       "dns": {
         "ns": [
           "elisabeth.ns.cloudflare.com",
@@ -38140,7 +38140,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 73,
+        "daysLeft": 72,
         "validTo": "2027-02-24T23:19:13.000Z",
         "error": null
       },
@@ -38327,7 +38327,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 559,
+      "duration": 362,
       "dns": {
         "ns": [
           "ashton.ns.cloudflare.com",
@@ -38341,7 +38341,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 73,
+        "daysLeft": 72,
         "validTo": "2027-02-25T07:40:42.000Z",
         "error": null
       },
@@ -38514,21 +38514,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 484,
+      "duration": 549,
       "dns": {
         "ns": [
           "nina.ns.cloudflare.com",
           "rodney.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 73,
+        "daysLeft": 72,
         "validTo": "2027-02-24T23:10:09.000Z",
         "error": null
       },
@@ -38701,7 +38701,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 558,
+      "duration": 328,
       "dns": {
         "ns": [
           "carter.ns.cloudflare.com",
@@ -38715,7 +38715,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 73,
+        "daysLeft": 72,
         "validTo": "2027-02-25T00:55:14.000Z",
         "error": null
       },
@@ -38902,7 +38902,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 612,
+      "duration": 544,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -38916,7 +38916,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 73,
+        "daysLeft": 72,
         "validTo": "2027-02-25T05:18:50.000Z",
         "error": null
       },
@@ -39089,21 +39089,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 385,
+      "duration": 393,
       "dns": {
         "ns": [
           "gannon.ns.cloudflare.com",
           "stevie.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 73,
+        "daysLeft": 72,
         "validTo": "2027-02-25T07:47:19.000Z",
         "error": null
       },
@@ -39276,21 +39276,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 595,
+      "duration": 524,
       "dns": {
         "ns": [
           "karina.ns.cloudflare.com",
           "randy.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.53.201",
-          "172.67.218.123"
+          "172.67.218.123",
+          "104.21.53.201"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 73,
+        "daysLeft": 72,
         "validTo": "2027-02-25T02:19:24.000Z",
         "error": null
       },
@@ -39463,7 +39463,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 326,
+      "duration": 365,
       "dns": {
         "ns": [
           "liberty.ns.cloudflare.com",
@@ -39477,7 +39477,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 73,
+        "daysLeft": 72,
         "validTo": "2027-02-25T06:45:08.000Z",
         "error": null
       },
@@ -39650,21 +39650,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 185,
+      "duration": 207,
       "dns": {
         "ns": [
           "betty.ns.cloudflare.com",
           "carl.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 73,
+        "daysLeft": 72,
         "validTo": "2027-02-25T07:33:27.000Z",
         "error": null
       },
@@ -39851,7 +39851,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 73,
+        "daysLeft": 72,
         "validTo": "2027-02-25T02:14:21.000Z",
         "error": null
       },
@@ -40025,7 +40025,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 292,
+      "duration": 244,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -40039,7 +40039,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 73,
+        "daysLeft": 72,
         "validTo": "2027-02-24T23:32:53.000Z",
         "error": null
       },
@@ -40226,15 +40226,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 245,
+      "duration": 228,
       "dns": {
         "ns": [
           "amir.ns.cloudflare.com",
           "zoe.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
@@ -40413,15 +40413,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 380,
+      "duration": 175,
       "dns": {
         "ns": [
           "amos.ns.cloudflare.com",
           "sara.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.84.60",
-          "172.67.187.30"
+          "172.67.187.30",
+          "104.21.84.60"
         ],
         "ok": true,
         "error": null
@@ -40600,7 +40600,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 393,
+      "duration": 499,
       "dns": {
         "ns": [
           "pedro.ns.cloudflare.com",
@@ -40614,7 +40614,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 44,
+        "daysLeft": 43,
         "validTo": "2027-01-26T22:18:34.000Z",
         "error": null
       },
@@ -40787,7 +40787,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 592,
+      "duration": 578,
       "dns": {
         "ns": [
           "alexis.ns.cloudflare.com",
@@ -40974,7 +40974,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 580,
+      "duration": 504,
       "dns": {
         "ns": [
           "betty.ns.cloudflare.com",
@@ -40988,7 +40988,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 44,
+        "daysLeft": 43,
         "validTo": "2027-01-27T00:57:45.000Z",
         "error": null
       },
@@ -41161,7 +41161,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 648,
+      "duration": 507,
       "dns": {
         "ns": [
           "elisabeth.ns.cloudflare.com",
@@ -41175,7 +41175,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 44,
+        "daysLeft": 43,
         "validTo": "2027-01-26T20:17:54.000Z",
         "error": null
       },
@@ -41349,15 +41349,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 355,
+      "duration": 293,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
           "will.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
@@ -41536,7 +41536,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 477,
+      "duration": 417,
       "dns": {
         "ns": [
           "nina.ns.cloudflare.com",
@@ -41723,15 +41723,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 522,
+      "duration": 478,
       "dns": {
         "ns": [
           "carter.ns.cloudflare.com",
           "liberty.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.128.60",
-          "104.21.0.196"
+          "104.21.0.196",
+          "172.67.128.60"
         ],
         "ok": true,
         "error": null
@@ -41910,15 +41910,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 326,
+      "duration": 335,
       "dns": {
         "ns": [
           "buck.ns.cloudflare.com",
           "diana.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.130.11",
-          "104.21.3.19"
+          "104.21.3.19",
+          "172.67.130.11"
         ],
         "ok": true,
         "error": null
@@ -42097,7 +42097,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 511,
+      "duration": 492,
       "dns": {
         "ns": [
           "gannon.ns.cloudflare.com",
@@ -42284,21 +42284,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 609,
+      "duration": 529,
       "dns": {
         "ns": [
           "amos.ns.cloudflare.com",
           "sara.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.95.188",
-          "172.67.170.250"
+          "172.67.170.250",
+          "104.21.95.188"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 44,
+        "daysLeft": 43,
         "validTo": "2027-01-27T00:03:50.000Z",
         "error": null
       },
@@ -42471,7 +42471,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 354,
+      "duration": 305,
       "dns": {
         "ns": [
           "liberty.ns.cloudflare.com",
@@ -42658,15 +42658,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 267,
+      "duration": 265,
       "dns": {
         "ns": [
           "alexis.ns.cloudflare.com",
           "candy.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.78.108",
-          "172.67.220.97"
+          "172.67.220.97",
+          "104.21.78.108"
         ],
         "ok": true,
         "error": null
@@ -42845,7 +42845,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 443,
+      "duration": 419,
       "dns": {
         "ns": [
           "betty.ns.cloudflare.com",
@@ -42859,7 +42859,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 45,
+        "daysLeft": 44,
         "validTo": "2027-01-28T00:22:43.000Z",
         "error": null
       },
@@ -43032,15 +43032,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 495,
+      "duration": 494,
       "dns": {
         "ns": [
           "lochlan.ns.cloudflare.com",
           "ollie.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.32.1",
-          "104.21.16.1"
+          "104.21.16.1",
+          "104.21.32.1"
         ],
         "ok": true,
         "error": null
@@ -43248,15 +43248,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 489,
+      "duration": 406,
       "dns": {
         "ns": [
           "ashton.ns.cloudflare.com",
           "paloma.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
@@ -43435,21 +43435,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 535,
+      "duration": 426,
       "dns": {
         "ns": [
           "nina.ns.cloudflare.com",
           "rodney.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 46,
+        "daysLeft": 45,
         "validTo": "2027-01-28T23:12:06.000Z",
         "error": null
       },
@@ -43622,7 +43622,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 534,
+      "duration": 373,
       "dns": {
         "ns": [
           "carter.ns.cloudflare.com",
@@ -43809,7 +43809,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 339,
+      "duration": 347,
       "dns": {
         "ns": [
           "buck.ns.cloudflare.com",
@@ -43823,7 +43823,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 48,
+        "daysLeft": 47,
         "validTo": "2027-01-30T21:27:55.000Z",
         "error": null
       },
@@ -43996,7 +43996,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 406,
+      "duration": 271,
       "dns": {
         "ns": [
           "amir.ns.cloudflare.com",
@@ -44183,7 +44183,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 200,
+      "duration": 295,
       "dns": {
         "ns": [
           "amos.ns.cloudflare.com",
@@ -44370,7 +44370,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 527,
+      "duration": 400,
       "dns": {
         "ns": [
           "pedro.ns.cloudflare.com",
@@ -44557,21 +44557,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 600,
+      "duration": 495,
       "dns": {
         "ns": [
           "darwin.ns.cloudflare.com",
           "shaz.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 48,
+        "daysLeft": 47,
         "validTo": "2027-01-31T01:01:40.000Z",
         "error": null
       },
@@ -44744,15 +44744,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 410,
+      "duration": 250,
       "dns": {
         "ns": [
           "riya.ns.cloudflare.com",
           "sergi.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.170.3",
-          "104.21.54.253"
+          "104.21.54.253",
+          "172.67.170.3"
         ],
         "ok": true,
         "error": null
@@ -44932,15 +44932,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 473,
+      "duration": 468,
       "dns": {
         "ns": [
           "lochlan.ns.cloudflare.com",
           "ollie.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
@@ -45119,7 +45119,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 260,
+      "duration": 233,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -45133,7 +45133,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 48,
+        "daysLeft": 47,
         "validTo": "2027-01-30T21:45:16.000Z",
         "error": null
       },
@@ -45306,7 +45306,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 541,
+      "duration": 369,
       "dns": {
         "ns": [
           "nina.ns.cloudflare.com",
@@ -45320,7 +45320,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 48,
+        "daysLeft": 47,
         "validTo": "2027-01-30T21:55:29.000Z",
         "error": null
       },
@@ -45493,7 +45493,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 212,
+      "duration": 295,
       "dns": {
         "ns": [
           "autumn.ns.cloudflare.com",
@@ -45680,7 +45680,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 428,
+      "duration": 514,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -45867,7 +45867,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 297,
+      "duration": 215,
       "dns": {
         "ns": [
           "amir.ns.cloudflare.com",
@@ -46054,7 +46054,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 553,
+      "duration": 360,
       "dns": {
         "ns": [
           "karina.ns.cloudflare.com",
@@ -46068,7 +46068,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 49,
+        "daysLeft": 48,
         "validTo": "2027-01-31T22:13:45.000Z",
         "error": null
       },
@@ -46241,7 +46241,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 475,
+      "duration": 324,
       "dns": {
         "ns": [
           "pedro.ns.cloudflare.com",
@@ -46255,7 +46255,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 49,
+        "daysLeft": 48,
         "validTo": "2027-01-31T23:49:45.000Z",
         "error": null
       },
@@ -46428,21 +46428,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 314,
+      "duration": 548,
       "dns": {
         "ns": [
           "alexis.ns.cloudflare.com",
           "candy.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 49,
+        "daysLeft": 48,
         "validTo": "2027-02-01T02:21:48.000Z",
         "error": null
       },
@@ -46615,7 +46615,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 553,
+      "duration": 379,
       "dns": {
         "ns": [
           "betty.ns.cloudflare.com",
@@ -46629,7 +46629,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 49,
+        "daysLeft": 48,
         "validTo": "2027-01-31T21:16:05.000Z",
         "error": null
       },
@@ -46802,15 +46802,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 399,
+      "duration": 411,
       "dns": {
         "ns": [
           "elisabeth.ns.cloudflare.com",
           "maxim.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.220.178",
-          "104.21.51.38"
+          "104.21.51.38",
+          "172.67.220.178"
         ],
         "ok": true,
         "error": null
@@ -46989,7 +46989,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 363,
+      "duration": 205,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -47177,7 +47177,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 452,
+      "duration": 435,
       "dns": {
         "ns": [
           "nina.ns.cloudflare.com",
@@ -47364,7 +47364,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 665,
+      "duration": 425,
       "dns": {
         "ns": [
           "carter.ns.cloudflare.com",
@@ -47551,7 +47551,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 499,
+      "duration": 571,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -47738,15 +47738,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 621,
+      "duration": 495,
       "dns": {
         "ns": [
           "gannon.ns.cloudflare.com",
           "stevie.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
@@ -47925,7 +47925,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 276,
+      "duration": 352,
       "dns": {
         "ns": [
           "amos.ns.cloudflare.com",
@@ -48112,21 +48112,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 375,
+      "duration": 277,
       "dns": {
         "ns": [
           "liberty.ns.cloudflare.com",
           "rohin.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.89.185",
-          "172.67.191.3"
+          "172.67.191.3",
+          "104.21.89.185"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 50,
+        "daysLeft": 49,
         "validTo": "2027-02-01T21:08:45.000Z",
         "error": null
       },
@@ -48299,7 +48299,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 244,
+      "duration": 279,
       "dns": {
         "ns": [
           "alexis.ns.cloudflare.com",
@@ -48486,7 +48486,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 593,
+      "duration": 521,
       "dns": {
         "ns": [
           "betty.ns.cloudflare.com",
@@ -48673,7 +48673,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 574,
+      "duration": 492,
       "dns": {
         "ns": [
           "lochlan.ns.cloudflare.com",
@@ -48860,7 +48860,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 547,
+      "duration": 377,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -49047,21 +49047,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 475,
+      "duration": 522,
       "dns": {
         "ns": [
           "nina.ns.cloudflare.com",
           "rodney.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.140.157",
-          "104.21.57.22"
+          "104.21.57.22",
+          "172.67.140.157"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 50,
+        "daysLeft": 49,
         "validTo": "2027-02-01T20:49:35.000Z",
         "error": null
       },
@@ -49234,7 +49234,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 606,
+      "duration": 585,
       "dns": {
         "ns": [
           "autumn.ns.cloudflare.com",
@@ -49248,7 +49248,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 50,
+        "daysLeft": 49,
         "validTo": "2027-02-01T22:26:53.000Z",
         "error": null
       },
@@ -49421,7 +49421,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 196,
+      "duration": 183,
       "dns": {
         "ns": [
           "buck.ns.cloudflare.com",
@@ -49608,7 +49608,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 522,
+      "duration": 419,
       "dns": {
         "ns": [
           "gannon.ns.cloudflare.com",
@@ -49795,7 +49795,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 429,
+      "duration": 593,
       "dns": {
         "ns": [
           "karina.ns.cloudflare.com",
@@ -49809,7 +49809,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 51,
+        "daysLeft": 50,
         "validTo": "2027-02-02T22:17:28.000Z",
         "error": null
       },
@@ -49982,15 +49982,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 284,
+      "duration": 382,
       "dns": {
         "ns": [
           "liberty.ns.cloudflare.com",
           "rohin.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.57.218",
-          "172.67.167.13"
+          "172.67.167.13",
+          "104.21.57.218"
         ],
         "ok": true,
         "error": null
@@ -50169,7 +50169,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 530,
+      "duration": 540,
       "dns": {
         "ns": [
           "darwin.ns.cloudflare.com",
@@ -50183,7 +50183,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 51,
+        "daysLeft": 50,
         "validTo": "2027-02-02T22:04:37.000Z",
         "error": null
       },
@@ -50356,7 +50356,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 276,
+      "duration": 259,
       "dns": {
         "ns": [
           "riya.ns.cloudflare.com",
@@ -50544,21 +50544,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 333,
+      "duration": 326,
       "dns": {
         "ns": [
           "elisabeth.ns.cloudflare.com",
           "maxim.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 51,
+        "daysLeft": 50,
         "validTo": "2027-02-02T21:05:56.000Z",
         "error": null
       },
@@ -50731,7 +50731,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 179,
+      "duration": 197,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -51107,7 +51107,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 569,
+      "duration": 457,
       "dns": {
         "ns": [
           "carter.ns.cloudflare.com",
@@ -51121,7 +51121,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 52,
+        "daysLeft": 51,
         "validTo": "2027-02-03T23:27:18.000Z",
         "error": null
       },
@@ -51294,21 +51294,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 391,
+      "duration": 245,
       "dns": {
         "ns": [
           "buck.ns.cloudflare.com",
           "diana.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.16.1",
-          "104.21.32.1"
+          "104.21.32.1",
+          "104.21.16.1"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 52,
+        "daysLeft": 51,
         "validTo": "2027-02-03T21:39:46.000Z",
         "error": null
       },
@@ -51481,7 +51481,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 617,
+      "duration": 415,
       "dns": {
         "ns": [
           "gannon.ns.cloudflare.com",
@@ -51668,15 +51668,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 283,
+      "duration": 338,
       "dns": {
         "ns": [
           "amos.ns.cloudflare.com",
           "sara.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.165.247",
-          "104.21.16.21"
+          "104.21.16.21",
+          "172.67.165.247"
         ],
         "ok": true,
         "error": null
@@ -51855,7 +51855,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 416,
+      "duration": 384,
       "dns": {
         "ns": [
           "pedro.ns.cloudflare.com",
@@ -52042,7 +52042,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 425,
+      "duration": 280,
       "dns": {
         "ns": [
           "alexis.ns.cloudflare.com",
@@ -52229,7 +52229,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 447,
+      "duration": 518,
       "dns": {
         "ns": [
           "betty.ns.cloudflare.com",
@@ -52416,7 +52416,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 572,
+      "duration": 436,
       "dns": {
         "ns": [
           "lochlan.ns.cloudflare.com",
@@ -52430,7 +52430,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 52,
+        "daysLeft": 51,
         "validTo": "2027-02-03T23:31:00.000Z",
         "error": null
       },
@@ -52603,7 +52603,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 206,
+      "duration": 265,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -52790,7 +52790,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 445,
+      "duration": 551,
       "dns": {
         "ns": [
           "nina.ns.cloudflare.com",
@@ -52804,7 +52804,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 52,
+        "daysLeft": 51,
         "validTo": "2027-02-04T00:03:31.000Z",
         "error": null
       },
@@ -52977,21 +52977,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 568,
+      "duration": 515,
       "dns": {
         "ns": [
           "carter.ns.cloudflare.com",
           "liberty.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.16.1",
-          "104.21.32.1"
+          "104.21.32.1",
+          "104.21.16.1"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 55,
+        "daysLeft": 54,
         "validTo": "2027-02-07T02:13:47.000Z",
         "error": null
       },
@@ -53164,7 +53164,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 541,
+      "duration": 490,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -53351,7 +53351,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 363,
+      "duration": 321,
       "dns": {
         "ns": [
           "amir.ns.cloudflare.com",
@@ -53538,7 +53538,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 561,
+      "duration": 476,
       "dns": {
         "ns": [
           "karina.ns.cloudflare.com",
@@ -53552,7 +53552,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 55,
+        "daysLeft": 54,
         "validTo": "2027-02-06T20:16:57.000Z",
         "error": null
       },
@@ -53725,21 +53725,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 574,
+      "duration": 537,
       "dns": {
         "ns": [
           "pedro.ns.cloudflare.com",
           "sloan.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 55,
+        "daysLeft": 54,
         "validTo": "2027-02-06T22:09:12.000Z",
         "error": null
       },
@@ -53912,15 +53912,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 214,
+      "duration": 289,
       "dns": {
         "ns": [
           "alexis.ns.cloudflare.com",
           "candy.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.189.3",
-          "104.21.43.237"
+          "104.21.43.237",
+          "172.67.189.3"
         ],
         "ok": true,
         "error": null
@@ -54099,7 +54099,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 300,
+      "duration": 201,
       "dns": {
         "ns": [
           "riya.ns.cloudflare.com",
@@ -54286,7 +54286,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 574,
+      "duration": 550,
       "dns": {
         "ns": [
           "lochlan.ns.cloudflare.com",
@@ -54300,7 +54300,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 55,
+        "daysLeft": 54,
         "validTo": "2027-02-06T20:55:24.000Z",
         "error": null
       },
@@ -54473,7 +54473,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 254,
+      "duration": 436,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -54487,7 +54487,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 55,
+        "daysLeft": 54,
         "validTo": "2027-02-07T04:06:13.000Z",
         "error": null
       },
@@ -54660,15 +54660,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 561,
+      "duration": 538,
       "dns": {
         "ns": [
           "nina.ns.cloudflare.com",
           "rodney.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
@@ -54847,15 +54847,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 438,
+      "duration": 538,
       "dns": {
         "ns": [
           "carter.ns.cloudflare.com",
           "liberty.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.160.96",
-          "104.21.58.146"
+          "104.21.58.146",
+          "172.67.160.96"
         ],
         "ok": true,
         "error": null
@@ -55034,15 +55034,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 220,
+      "duration": 269,
       "dns": {
         "ns": [
           "buck.ns.cloudflare.com",
           "diana.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
@@ -55221,15 +55221,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 573,
+      "duration": 521,
       "dns": {
         "ns": [
           "gannon.ns.cloudflare.com",
           "stevie.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.23.144",
-          "172.67.211.166"
+          "172.67.211.166",
+          "104.21.23.144"
         ],
         "ok": true,
         "error": null
@@ -55408,7 +55408,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 371,
+      "duration": 193,
       "dns": {
         "ns": [
           "amos.ns.cloudflare.com",
@@ -55595,15 +55595,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 463,
+      "duration": 230,
       "dns": {
         "ns": [
           "liberty.ns.cloudflare.com",
           "rohin.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.80.198",
-          "172.67.153.102"
+          "172.67.153.102",
+          "104.21.80.198"
         ],
         "ok": true,
         "error": null
@@ -55782,7 +55782,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 413,
+      "duration": 156,
       "dns": {
         "ns": [
           "alexis.ns.cloudflare.com",
@@ -55969,15 +55969,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 618,
+      "duration": 462,
       "dns": {
         "ns": [
           "betty.ns.cloudflare.com",
           "carl.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.91.237",
-          "172.67.181.235"
+          "172.67.181.235",
+          "104.21.91.237"
         ],
         "ok": true,
         "error": null
@@ -56156,7 +56156,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 399,
+      "duration": 402,
       "dns": {
         "ns": [
           "elisabeth.ns.cloudflare.com",
@@ -56344,15 +56344,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 399,
+      "duration": 220,
       "dns": {
         "ns": [
           "colette.ns.cloudflare.com",
           "santino.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
@@ -56532,7 +56532,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 484,
+      "duration": 503,
       "dns": {
         "ns": [
           "carter.ns.cloudflare.com",
@@ -56719,15 +56719,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 451,
+      "duration": 581,
       "dns": {
         "ns": [
           "buck.ns.cloudflare.com",
           "diana.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.91.63",
-          "172.67.211.29"
+          "172.67.211.29",
+          "104.21.91.63"
         ],
         "ok": true,
         "error": null
@@ -56906,15 +56906,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 280,
+      "duration": 350,
       "dns": {
         "ns": [
           "amir.ns.cloudflare.com",
           "zoe.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.46.45",
-          "172.67.223.159"
+          "172.67.223.159",
+          "104.21.46.45"
         ],
         "ok": true,
         "error": null
@@ -57093,7 +57093,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 354,
+      "duration": 333,
       "dns": {
         "ns": [
           "amos.ns.cloudflare.com",
@@ -57280,15 +57280,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 356,
+      "duration": 327,
       "dns": {
         "ns": [
           "liberty.ns.cloudflare.com",
           "rohin.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.186.65",
-          "104.21.76.33"
+          "104.21.76.33",
+          "172.67.186.65"
         ],
         "ok": true,
         "error": null
@@ -57467,7 +57467,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 490,
+      "duration": 404,
       "dns": {
         "ns": [
           "darwin.ns.cloudflare.com",
@@ -57481,7 +57481,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 57,
+        "daysLeft": 56,
         "validTo": "2027-02-08T22:20:55.000Z",
         "error": null
       },
@@ -57654,7 +57654,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 669,
+      "duration": 417,
       "dns": {
         "ns": [
           "riya.ns.cloudflare.com",
@@ -57841,15 +57841,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 306,
+      "duration": 349,
       "dns": {
         "ns": [
           "elisabeth.ns.cloudflare.com",
           "maxim.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.36.203",
-          "172.67.199.74"
+          "172.67.199.74",
+          "104.21.36.203"
         ],
         "ok": true,
         "error": null
@@ -58028,7 +58028,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 590,
+      "duration": 572,
       "dns": {
         "ns": [
           "nina.ns.cloudflare.com",
@@ -58042,7 +58042,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 57,
+        "daysLeft": 56,
         "validTo": "2027-02-08T23:44:31.000Z",
         "error": null
       },
@@ -58215,7 +58215,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 449,
+      "duration": 288,
       "dns": {
         "ns": [
           "buck.ns.cloudflare.com",
@@ -58402,7 +58402,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 564,
+      "duration": 425,
       "dns": {
         "ns": [
           "gannon.ns.cloudflare.com",
@@ -58589,7 +58589,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 215,
+      "duration": 262,
       "dns": {
         "ns": [
           "liberty.ns.cloudflare.com",
@@ -58776,7 +58776,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 636,
+      "duration": 559,
       "dns": {
         "ns": [
           "darwin.ns.cloudflare.com",
@@ -58963,7 +58963,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 705,
+      "duration": 463,
       "dns": {
         "ns": [
           "betty.ns.cloudflare.com",
@@ -59150,15 +59150,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 237,
+      "duration": 205,
       "dns": {
         "ns": [
           "elisabeth.ns.cloudflare.com",
           "maxim.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
@@ -59337,7 +59337,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 505,
+      "duration": 559,
       "dns": {
         "ns": [
           "ashton.ns.cloudflare.com",
@@ -59524,7 +59524,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 597,
+      "duration": 387,
       "dns": {
         "ns": [
           "nina.ns.cloudflare.com",
@@ -59711,7 +59711,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 319,
+      "duration": 304,
       "dns": {
         "ns": [
           "autumn.ns.cloudflare.com",
@@ -59725,7 +59725,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 59,
+        "daysLeft": 58,
         "validTo": "2027-02-10T21:00:35.000Z",
         "error": null
       },
@@ -59898,15 +59898,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 623,
+      "duration": 514,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
           "mack.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
@@ -60085,21 +60085,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 543,
+      "duration": 514,
       "dns": {
         "ns": [
           "gannon.ns.cloudflare.com",
           "stevie.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 59,
+        "daysLeft": 58,
         "validTo": "2027-02-10T20:10:33.000Z",
         "error": null
       },
@@ -60272,15 +60272,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 411,
+      "duration": 410,
       "dns": {
         "ns": [
           "amos.ns.cloudflare.com",
           "sara.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.3.135",
-          "172.67.130.189"
+          "172.67.130.189",
+          "104.21.3.135"
         ],
         "ok": true,
         "error": null
@@ -60459,15 +60459,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 597,
+      "duration": 508,
       "dns": {
         "ns": [
           "pedro.ns.cloudflare.com",
           "sloan.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
@@ -60646,7 +60646,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 416,
+      "duration": 282,
       "dns": {
         "ns": [
           "alexis.ns.cloudflare.com",
@@ -60833,15 +60833,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 459,
+      "duration": 326,
       "dns": {
         "ns": [
           "riya.ns.cloudflare.com",
           "sergi.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
@@ -61020,7 +61020,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 473,
+      "duration": 453,
       "dns": {
         "ns": [
           "lochlan.ns.cloudflare.com",
@@ -61207,7 +61207,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 343,
+      "duration": 381,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -61394,15 +61394,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 595,
+      "duration": 450,
       "dns": {
         "ns": [
           "nina.ns.cloudflare.com",
           "rodney.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
@@ -61581,15 +61581,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 356,
+      "duration": 207,
       "dns": {
         "ns": [
           "autumn.ns.cloudflare.com",
           "tom.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.25.126",
-          "172.67.134.60"
+          "172.67.134.60",
+          "104.21.25.126"
         ],
         "ok": true,
         "error": null
@@ -61768,7 +61768,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 697,
+      "duration": 580,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -61955,15 +61955,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 253,
+      "duration": 609,
       "dns": {
         "ns": [
           "amir.ns.cloudflare.com",
           "zoe.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.187.228",
-          "104.21.64.217"
+          "104.21.64.217",
+          "172.67.187.228"
         ],
         "ok": true,
         "error": null
@@ -62142,7 +62142,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 315,
+      "duration": 384,
       "dns": {
         "ns": [
           "amos.ns.cloudflare.com",
@@ -62329,7 +62329,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 482,
+      "duration": 223,
       "dns": {
         "ns": [
           "liberty.ns.cloudflare.com",
@@ -62516,7 +62516,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 302,
+      "duration": 336,
       "dns": {
         "ns": [
           "alexis.ns.cloudflare.com",
@@ -62703,7 +62703,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 523,
+      "duration": 518,
       "dns": {
         "ns": [
           "riya.ns.cloudflare.com",
@@ -62890,7 +62890,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 294,
+      "duration": 595,
       "dns": {
         "ns": [
           "elisabeth.ns.cloudflare.com",
@@ -63077,7 +63077,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 366,
+      "duration": 262,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -63264,15 +63264,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 713,
+      "duration": 657,
       "dns": {
         "ns": [
           "colette.ns.cloudflare.com",
           "santino.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.184.186",
-          "104.21.19.22"
+          "104.21.19.22",
+          "172.67.184.186"
         ],
         "ok": true,
         "error": null
@@ -63451,21 +63451,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 219,
+      "duration": 207,
       "dns": {
         "ns": [
           "autumn.ns.cloudflare.com",
           "tom.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 63,
+        "daysLeft": 62,
         "validTo": "2027-02-15T07:00:48.000Z",
         "error": null
       },
@@ -63638,15 +63638,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 443,
+      "duration": 376,
       "dns": {
         "ns": [
           "buck.ns.cloudflare.com",
           "diana.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.146.103",
-          "104.21.41.95"
+          "104.21.41.95",
+          "172.67.146.103"
         ],
         "ok": true,
         "error": null
@@ -63825,7 +63825,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 398,
+      "duration": 260,
       "dns": {
         "ns": [
           "amir.ns.cloudflare.com",
@@ -64012,7 +64012,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 688,
+      "duration": 207,
       "dns": {
         "ns": [
           "amos.ns.cloudflare.com",
@@ -64199,15 +64199,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 240,
+      "duration": 217,
       "dns": {
         "ns": [
           "liberty.ns.cloudflare.com",
           "rohin.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
@@ -64386,15 +64386,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 601,
+      "duration": 658,
       "dns": {
         "ns": [
           "alexis.ns.cloudflare.com",
           "candy.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.85.31",
-          "172.67.201.189"
+          "172.67.201.189",
+          "104.21.85.31"
         ],
         "ok": true,
         "error": null
@@ -64573,15 +64573,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 231,
+      "duration": 604,
       "dns": {
         "ns": [
           "riya.ns.cloudflare.com",
           "sergi.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.16.1",
-          "104.21.32.1"
+          "104.21.32.1",
+          "104.21.16.1"
         ],
         "ok": true,
         "error": null
@@ -64760,15 +64760,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 387,
+      "duration": 542,
       "dns": {
         "ns": [
           "elisabeth.ns.cloudflare.com",
           "maxim.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
@@ -64947,7 +64947,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 496,
+      "duration": 585,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -64961,7 +64961,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 64,
+        "daysLeft": 63,
         "validTo": "2027-02-15T21:03:21.000Z",
         "error": null
       },
@@ -65134,7 +65134,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 321,
+      "duration": 462,
       "dns": {
         "ns": [
           "colette.ns.cloudflare.com",
@@ -65321,15 +65321,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 315,
+      "duration": 595,
       "dns": {
         "ns": [
           "autumn.ns.cloudflare.com",
           "tom.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.42.72",
-          "172.67.203.62"
+          "172.67.203.62",
+          "104.21.42.72"
         ],
         "ok": true,
         "error": null
@@ -65508,15 +65508,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 293,
+      "duration": 291,
       "dns": {
         "ns": [
           "buck.ns.cloudflare.com",
           "diana.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
@@ -65695,7 +65695,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 416,
+      "duration": 415,
       "dns": {
         "ns": [
           "amir.ns.cloudflare.com",
@@ -65882,7 +65882,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 471,
+      "duration": 360,
       "dns": {
         "ns": [
           "amos.ns.cloudflare.com",
@@ -66069,15 +66069,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 716,
+      "duration": 589,
       "dns": {
         "ns": [
           "liberty.ns.cloudflare.com",
           "rohin.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
@@ -66256,7 +66256,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 679,
+      "duration": 404,
       "dns": {
         "ns": [
           "alexis.ns.cloudflare.com",
@@ -66443,7 +66443,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 679,
+      "duration": 306,
       "dns": {
         "ns": [
           "riya.ns.cloudflare.com",
@@ -66457,7 +66457,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 72,
+        "daysLeft": 71,
         "validTo": "2027-02-23T21:23:34.000Z",
         "error": null
       },
@@ -66630,15 +66630,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 557,
+      "duration": 350,
       "dns": {
         "ns": [
           "elisabeth.ns.cloudflare.com",
           "maxim.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.82.99",
-          "172.67.200.34"
+          "172.67.200.34",
+          "104.21.82.99"
         ],
         "ok": true,
         "error": null
@@ -66817,7 +66817,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 288,
+      "duration": 245,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -66831,7 +66831,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 72,
+        "daysLeft": 71,
         "validTo": "2027-02-23T20:05:26.000Z",
         "error": null
       },
@@ -67004,7 +67004,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 710,
+      "duration": 519,
       "dns": {
         "ns": [
           "colette.ns.cloudflare.com",
@@ -67191,21 +67191,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 541,
+      "duration": 489,
       "dns": {
         "ns": [
           "autumn.ns.cloudflare.com",
           "tom.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 72,
+        "daysLeft": 71,
         "validTo": "2027-02-23T20:03:16.000Z",
         "error": null
       },
@@ -67378,15 +67378,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 578,
+      "duration": 441,
       "dns": {
         "ns": [
           "buck.ns.cloudflare.com",
           "diana.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
@@ -67565,7 +67565,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 419,
+      "duration": 166,
       "dns": {
         "ns": [
           "amir.ns.cloudflare.com",
@@ -67752,15 +67752,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 313,
+      "duration": 380,
       "dns": {
         "ns": [
           "amos.ns.cloudflare.com",
           "sara.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.151.74",
-          "104.21.12.18"
+          "104.21.12.18",
+          "172.67.151.74"
         ],
         "ok": true,
         "error": null
@@ -67939,15 +67939,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 739,
+      "duration": 155,
       "dns": {
         "ns": [
           "liberty.ns.cloudflare.com",
           "rohin.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.32.1",
-          "104.21.16.1"
+          "104.21.16.1",
+          "104.21.32.1"
         ],
         "ok": true,
         "error": null
@@ -68126,15 +68126,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 265,
+      "duration": 376,
       "dns": {
         "ns": [
           "alexis.ns.cloudflare.com",
           "candy.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.96.106",
-          "172.67.176.220"
+          "172.67.176.220",
+          "104.21.96.106"
         ],
         "ok": true,
         "error": null
@@ -68313,15 +68313,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 256,
+      "duration": 216,
       "dns": {
         "ns": [
           "riya.ns.cloudflare.com",
           "sergi.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.16.1",
-          "104.21.32.1"
+          "104.21.32.1",
+          "104.21.16.1"
         ],
         "ok": true,
         "error": null
@@ -68500,7 +68500,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 678,
+      "duration": 634,
       "dns": {
         "ns": [
           "elisabeth.ns.cloudflare.com",
@@ -68687,7 +68687,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 192,
+      "duration": 219,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -68874,21 +68874,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 601,
+      "duration": 577,
       "dns": {
         "ns": [
           "colette.ns.cloudflare.com",
           "santino.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 73,
+        "daysLeft": 72,
         "validTo": "2027-02-24T22:15:35.000Z",
         "error": null
       },
@@ -69061,15 +69061,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 541,
+      "duration": 219,
       "dns": {
         "ns": [
           "autumn.ns.cloudflare.com",
           "tom.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.170.229",
-          "104.21.28.153"
+          "104.21.28.153",
+          "172.67.170.229"
         ],
         "ok": true,
         "error": null
@@ -69248,7 +69248,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 355,
+      "duration": 324,
       "dns": {
         "ns": [
           "buck.ns.cloudflare.com",
@@ -69435,7 +69435,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 264,
+      "duration": 288,
       "dns": {
         "ns": [
           "amir.ns.cloudflare.com",
@@ -69622,21 +69622,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 236,
+      "duration": 573,
       "dns": {
         "ns": [
           "amos.ns.cloudflare.com",
           "sara.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 76,
+        "daysLeft": 75,
         "validTo": "2027-02-27T23:26:24.000Z",
         "error": null
       },
@@ -69809,7 +69809,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 228,
+      "duration": 477,
       "dns": {
         "ns": [
           "liberty.ns.cloudflare.com",
@@ -69996,7 +69996,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 368,
+      "duration": 280,
       "dns": {
         "ns": [
           "alexis.ns.cloudflare.com",
@@ -70183,15 +70183,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 602,
+      "duration": 249,
       "dns": {
         "ns": [
           "riya.ns.cloudflare.com",
           "sergi.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.164.48",
-          "104.21.33.147"
+          "104.21.33.147",
+          "172.67.164.48"
         ],
         "ok": true,
         "error": null
@@ -70370,7 +70370,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 592,
+      "duration": 625,
       "dns": {
         "ns": [
           "elisabeth.ns.cloudflare.com",
@@ -70557,7 +70557,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 270,
+      "duration": 547,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -70571,7 +70571,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 76,
+        "daysLeft": 75,
         "validTo": "2027-02-27T22:30:09.000Z",
         "error": null
       },
@@ -70744,7 +70744,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 385,
+      "duration": 439,
       "dns": {
         "ns": [
           "colette.ns.cloudflare.com",
@@ -70758,7 +70758,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 76,
+        "daysLeft": 75,
         "validTo": "2027-02-28T01:51:20.000Z",
         "error": null
       },
@@ -70931,15 +70931,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 318,
+      "duration": 492,
       "dns": {
         "ns": [
           "autumn.ns.cloudflare.com",
           "tom.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.166.90",
-          "104.21.11.148"
+          "104.21.11.148",
+          "172.67.166.90"
         ],
         "ok": true,
         "error": null
@@ -71118,7 +71118,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 427,
+      "duration": 392,
       "dns": {
         "ns": [
           "buck.ns.cloudflare.com",
@@ -71305,15 +71305,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 589,
+      "duration": 338,
       "dns": {
         "ns": [
           "amir.ns.cloudflare.com",
           "zoe.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
@@ -71492,21 +71492,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 473,
+      "duration": 412,
       "dns": {
         "ns": [
           "amos.ns.cloudflare.com",
           "sara.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.139.181",
-          "104.21.8.161"
+          "104.21.8.161",
+          "172.67.139.181"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 77,
+        "daysLeft": 76,
         "validTo": "2027-03-01T01:35:14.000Z",
         "error": null
       },
@@ -71679,7 +71679,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 456,
+      "duration": 555,
       "dns": {
         "ns": [
           "liberty.ns.cloudflare.com",
@@ -71693,7 +71693,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 77,
+        "daysLeft": 76,
         "validTo": "2027-03-01T02:10:44.000Z",
         "error": null
       },
@@ -71866,7 +71866,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 608,
+      "duration": 489,
       "dns": {
         "ns": [
           "alexis.ns.cloudflare.com",
@@ -71880,7 +71880,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 77,
+        "daysLeft": 76,
         "validTo": "2027-03-01T03:00:34.000Z",
         "error": null
       },
@@ -72053,11 +72053,11 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 1026,
+      "duration": 1012,
       "dns": {
         "ns": [
-          "ns1.renewyourname.net",
-          "ns2.renewyourname.net"
+          "ns2.renewyourname.net",
+          "ns1.renewyourname.net"
         ],
         "a": [
           "52.223.13.41"
@@ -72066,7 +72066,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 182,
+        "daysLeft": 181,
         "validTo": "2027-06-14T06:56:47.000Z",
         "error": null
       },
@@ -72225,11 +72225,11 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 3116,
+      "duration": 5069,
       "dns": {
         "ns": [
-          "ns2.renewyourname.net",
-          "ns1.renewyourname.net"
+          "ns1.renewyourname.net",
+          "ns2.renewyourname.net"
         ],
         "a": [
           "52.223.13.41"
@@ -72238,9 +72238,9 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 182,
-        "validTo": "2027-06-14T07:38:17.000Z",
-        "error": null
+        "daysLeft": null,
+        "validTo": null,
+        "error": "timeout"
       },
       "redirect": null,
       "ns_expected": [
@@ -72261,7 +72261,7 @@
         "match": null,
         "glue": null,
         "live_folder": null,
-        "error": null
+        "error": "The operation was aborted due to timeout"
       },
       "index": {
         "indexed": true,
@@ -72357,7 +72357,7 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 1381,
+      "duration": 1015,
       "dns": {
         "ns": [
           "ns1.renewyourname.net",
@@ -72370,7 +72370,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 182,
+        "daysLeft": 181,
         "validTo": "2027-06-14T06:58:10.000Z",
         "error": null
       },
@@ -72393,7 +72393,7 @@
         "match": null,
         "glue": null,
         "live_folder": null,
-        "error": "fetch failed"
+        "error": null
       },
       "index": {
         "indexed": true,
@@ -72489,11 +72489,11 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 941,
+      "duration": 1304,
       "dns": {
         "ns": [
-          "ns2.renewyourname.net",
-          "ns1.renewyourname.net"
+          "ns1.renewyourname.net",
+          "ns2.renewyourname.net"
         ],
         "a": [
           "52.223.13.41"
@@ -72525,7 +72525,7 @@
         "match": null,
         "glue": null,
         "live_folder": null,
-        "error": "fetch failed"
+        "error": null
       },
       "index": {
         "indexed": false,
@@ -72631,7 +72631,7 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 1256,
+      "duration": 7340,
       "dns": {
         "ns": [
           "ns1.renewyourname.net",
@@ -72644,7 +72644,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 182,
+        "daysLeft": 181,
         "validTo": "2027-06-14T07:22:50.000Z",
         "error": null
       },
@@ -72763,7 +72763,7 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 1089,
+      "duration": 1169,
       "dns": {
         "ns": [
           "ns2.renewyourname.net",
@@ -72799,7 +72799,7 @@
         "match": null,
         "glue": null,
         "live_folder": null,
-        "error": "fetch failed"
+        "error": null
       },
       "index": {
         "indexed": false,
@@ -72921,11 +72921,11 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 935,
+      "duration": 3137,
       "dns": {
         "ns": [
-          "ns1.renewyourname.net",
-          "ns2.renewyourname.net"
+          "ns2.renewyourname.net",
+          "ns1.renewyourname.net"
         ],
         "a": [
           "52.223.13.41"
@@ -72934,7 +72934,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 182,
+        "daysLeft": 181,
         "validTo": "2027-06-14T06:58:26.000Z",
         "error": null
       },
@@ -73060,14 +73060,14 @@
     },
     {
       "url": "https://ek333win.org",
-      "status": 200,
-      "ok": true,
-      "alive": true,
-      "duration": 1234,
+      "status": "ERROR",
+      "ok": false,
+      "alive": false,
+      "duration": 10469,
       "dns": {
         "ns": [
-          "ns1.renewyourname.net",
-          "ns2.renewyourname.net"
+          "ns2.renewyourname.net",
+          "ns1.renewyourname.net"
         ],
         "a": [
           "52.223.13.41"
@@ -73075,22 +73075,19 @@
         "ok": true,
         "error": null
       },
-      "ssl": {
-        "daysLeft": 182,
-        "validTo": "2027-06-14T08:38:45.000Z",
-        "error": null
-      },
+      "ssl": null,
       "redirect": null,
+      "error": "The operation was aborted due to timeout",
       "ns_expected": [
         "riya.ns.cloudflare.com",
         "sergi.ns.cloudflare.com"
       ],
       "ns_match": false,
       "cloak": {
-        "present": false,
+        "present": null,
         "status": null,
-        "error": null,
-        "http": 200
+        "error": "The operation was aborted due to timeout",
+        "http": null
       },
       "subfolder": {
         "folder": null,
@@ -73099,7 +73096,7 @@
         "match": null,
         "glue": null,
         "live_folder": null,
-        "error": null
+        "error": "The operation was aborted due to timeout"
       },
       "index": {
         "indexed": true,
@@ -73205,15 +73202,15 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 506,
+      "duration": 227,
       "dns": {
         "ns": [
           "dolly.ns.cloudflare.com",
           "wilson.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.209.23",
-          "104.21.58.222"
+          "104.21.58.222",
+          "172.67.209.23"
         ],
         "ok": true,
         "error": null
@@ -73331,21 +73328,21 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 313,
+      "duration": 341,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
           "will.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 36,
+        "daysLeft": 35,
         "validTo": "2027-01-19T02:03:52.000Z",
         "error": null
       },
@@ -73487,7 +73484,7 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 449,
+      "duration": 143,
       "dns": {
         "ns": [
           "nina.ns.cloudflare.com",
@@ -73501,7 +73498,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 37,
+        "daysLeft": 36,
         "validTo": "2027-01-19T23:53:29.000Z",
         "error": null
       },
@@ -73628,15 +73625,15 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 285,
+      "duration": 286,
       "dns": {
         "ns": [
           "amos.ns.cloudflare.com",
           "sara.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
@@ -73769,7 +73766,7 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 393,
+      "duration": 454,
       "dns": {
         "ns": [
           "riya.ns.cloudflare.com",
@@ -73783,7 +73780,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 36,
+        "daysLeft": 35,
         "validTo": "2027-01-19T06:46:48.000Z",
         "error": null
       },
@@ -73910,21 +73907,21 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 273,
+      "duration": 454,
       "dns": {
         "ns": [
           "liberty.ns.cloudflare.com",
           "rohin.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.21.71",
-          "172.67.197.1"
+          "172.67.197.1",
+          "104.21.21.71"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 36,
+        "daysLeft": 35,
         "validTo": "2027-01-19T02:29:13.000Z",
         "error": null
       },
@@ -74081,15 +74078,15 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 431,
+      "duration": 271,
       "dns": {
         "ns": [
           "alexis.ns.cloudflare.com",
           "candy.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
@@ -74207,7 +74204,7 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 229,
+      "duration": 439,
       "dns": {
         "ns": [
           "amir.ns.cloudflare.com",
@@ -74221,7 +74218,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 45,
+        "daysLeft": 44,
         "validTo": "2027-01-28T02:55:29.000Z",
         "error": null
       },
@@ -74333,7 +74330,7 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 361,
+      "duration": 536,
       "dns": {
         "ns": [
           "buck.ns.cloudflare.com",
@@ -74347,7 +74344,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 46,
+        "daysLeft": 45,
         "validTo": "2027-01-28T21:54:38.000Z",
         "error": null
       },
@@ -74489,21 +74486,21 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 282,
+      "duration": 257,
       "dns": {
         "ns": [
           "cartman.ns.cloudflare.com",
           "hadlee.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 46,
+        "daysLeft": 45,
         "validTo": "2027-01-28T20:40:55.000Z",
         "error": null
       },
@@ -74630,21 +74627,21 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 441,
+      "duration": 222,
       "dns": {
         "ns": [
           "betty.ns.cloudflare.com",
           "carl.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 45,
+        "daysLeft": 44,
         "validTo": "2027-01-27T21:31:32.000Z",
         "error": null
       },
@@ -74771,21 +74768,21 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 407,
+      "duration": 167,
       "dns": {
         "ns": [
           "autumn.ns.cloudflare.com",
           "tom.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.173.71",
-          "104.21.96.52"
+          "104.21.96.52",
+          "172.67.173.71"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 45,
+        "daysLeft": 44,
         "validTo": "2027-01-28T05:56:44.000Z",
         "error": null
       },
@@ -74927,7 +74924,7 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 448,
+      "duration": 297,
       "dns": {
         "ns": [
           "dolly.ns.cloudflare.com",
@@ -74941,7 +74938,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 45,
+        "daysLeft": 44,
         "validTo": "2027-01-27T23:24:35.000Z",
         "error": null
       },
@@ -75068,21 +75065,21 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 273,
+      "duration": 344,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
           "will.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.70.172",
-          "172.67.138.7"
+          "172.67.138.7",
+          "104.21.70.172"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 45,
+        "daysLeft": 44,
         "validTo": "2027-01-27T22:59:28.000Z",
         "error": null
       },
@@ -75194,7 +75191,7 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 451,
+      "duration": 437,
       "dns": {
         "ns": [
           "elisabeth.ns.cloudflare.com",
@@ -75335,7 +75332,7 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 222,
+      "duration": 253,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -75491,21 +75488,21 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 490,
+      "duration": 183,
       "dns": {
         "ns": [
           "cartman.ns.cloudflare.com",
           "hadlee.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.162.171",
-          "104.21.15.138"
+          "104.21.15.138",
+          "172.67.162.171"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 55,
+        "daysLeft": 54,
         "validTo": "2027-02-07T07:56:59.000Z",
         "error": null
       },
@@ -75632,7 +75629,7 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 223,
+      "duration": 349,
       "dns": {
         "ns": [
           "autumn.ns.cloudflare.com",
@@ -75773,7 +75770,7 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 310,
+      "duration": 194,
       "dns": {
         "ns": [
           "buck.ns.cloudflare.com",
@@ -75914,15 +75911,15 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 610,
+      "duration": 311,
       "dns": {
         "ns": [
           "amir.ns.cloudflare.com",
           "zoe.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
@@ -76085,15 +76082,15 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 376,
+      "duration": 262,
       "dns": {
         "ns": [
           "elisabeth.ns.cloudflare.com",
           "maxim.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.16.1",
-          "104.21.32.1"
+          "104.21.32.1",
+          "104.21.16.1"
         ],
         "ok": true,
         "error": null
@@ -76187,7 +76184,7 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 653,
+      "duration": 624,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -76201,7 +76198,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 55,
+        "daysLeft": 54,
         "validTo": "2027-02-07T07:19:06.000Z",
         "error": null
       },
@@ -76291,21 +76288,21 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 337,
+      "duration": 415,
       "dns": {
         "ns": [
           "cartman.ns.cloudflare.com",
           "hadlee.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.186.44",
-          "104.21.19.126"
+          "104.21.19.126",
+          "172.67.186.44"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 56,
+        "daysLeft": 55,
         "validTo": "2027-02-07T23:02:25.000Z",
         "error": null
       },
@@ -76479,15 +76476,15 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 242,
+      "duration": 173,
       "dns": {
         "ns": [
           "autumn.ns.cloudflare.com",
           "tom.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
@@ -76608,15 +76605,15 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 503,
+      "duration": 222,
       "dns": {
         "ns": [
           "buck.ns.cloudflare.com",
           "diana.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
@@ -76710,15 +76707,15 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 162,
+      "duration": 254,
       "dns": {
         "ns": [
           "elisabeth.ns.cloudflare.com",
           "maxim.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.188.73",
-          "104.21.32.235"
+          "104.21.32.235",
+          "172.67.188.73"
         ],
         "ok": true,
         "error": null
@@ -76851,21 +76848,21 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 684,
+      "duration": 471,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
           "will.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.186.222",
-          "104.21.68.52"
+          "104.21.68.52",
+          "172.67.186.222"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 55,
+        "daysLeft": 54,
         "validTo": "2027-02-07T07:38:58.000Z",
         "error": null
       },
@@ -77007,15 +77004,15 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 227,
+      "duration": 143,
       "dns": {
         "ns": [
           "colette.ns.cloudflare.com",
           "santino.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
@@ -77148,15 +77145,15 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 611,
+      "duration": 605,
       "dns": {
         "ns": [
           "autumn.ns.cloudflare.com",
           "tom.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
@@ -77289,7 +77286,7 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 570,
+      "duration": 331,
       "dns": {
         "ns": [
           "buck.ns.cloudflare.com",
@@ -77430,7 +77427,7 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 593,
+      "duration": 425,
       "dns": {
         "ns": [
           "elisabeth.ns.cloudflare.com",
@@ -77444,7 +77441,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 56,
+        "daysLeft": 55,
         "validTo": "2027-02-08T05:40:50.000Z",
         "error": null
       },
@@ -77571,7 +77568,7 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 603,
+      "duration": 223,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
@@ -77727,7 +77724,7 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 411,
+      "duration": 461,
       "dns": {
         "ns": [
           "colette.ns.cloudflare.com",
@@ -77741,7 +77738,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 55,
+        "daysLeft": 54,
         "validTo": "2027-02-07T07:46:01.000Z",
         "error": null
       },
@@ -77868,21 +77865,21 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 596,
+      "duration": 606,
       "dns": {
         "ns": [
           "autumn.ns.cloudflare.com",
           "tom.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.168.175",
-          "104.21.79.12"
+          "104.21.79.12",
+          "172.67.168.175"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 56,
+        "daysLeft": 55,
         "validTo": "2027-02-07T21:18:35.000Z",
         "error": null
       },
@@ -78009,21 +78006,21 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 372,
+      "duration": 299,
       "dns": {
         "ns": [
           "buck.ns.cloudflare.com",
           "diana.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 55,
+        "daysLeft": 54,
         "validTo": "2027-02-07T06:53:05.000Z",
         "error": null
       },
@@ -78150,15 +78147,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 498,
+      "duration": 409,
       "dns": {
         "ns": [
           "buck.ns.cloudflare.com",
           "diana.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.32.1",
-          "104.21.16.1"
+          "104.21.16.1",
+          "104.21.32.1"
         ],
         "ok": true,
         "error": null
@@ -78351,7 +78348,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 374,
+      "duration": 465,
       "dns": {
         "ns": [
           "betty.ns.cloudflare.com",
@@ -78365,7 +78362,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 83,
+        "daysLeft": 82,
         "validTo": "2027-03-07T06:57:35.000Z",
         "error": null
       },
@@ -78538,15 +78535,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 314,
+      "duration": 300,
       "dns": {
         "ns": [
           "lochlan.ns.cloudflare.com",
           "ollie.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.167.9",
-          "104.21.57.214"
+          "104.21.57.214",
+          "172.67.167.9"
         ],
         "ok": true,
         "error": null
@@ -78725,15 +78722,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 383,
+      "duration": 434,
       "dns": {
         "ns": [
           "ashton.ns.cloudflare.com",
           "paloma.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
@@ -78912,15 +78909,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 403,
+      "duration": 625,
       "dns": {
         "ns": [
           "nina.ns.cloudflare.com",
           "rodney.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.202.59",
-          "104.21.22.35"
+          "104.21.22.35",
+          "172.67.202.59"
         ],
         "ok": true,
         "error": null
@@ -79099,7 +79096,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 371,
+      "duration": 610,
       "dns": {
         "ns": [
           "autumn.ns.cloudflare.com",
@@ -79286,7 +79283,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 604,
+      "duration": 591,
       "dns": {
         "ns": [
           "buck.ns.cloudflare.com",
@@ -79473,21 +79470,21 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 511,
+      "duration": 386,
       "dns": {
         "ns": [
           "amir.ns.cloudflare.com",
           "zoe.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.90.180",
-          "172.67.203.92"
+          "172.67.203.92",
+          "104.21.90.180"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 84,
+        "daysLeft": 83,
         "validTo": "2027-03-07T23:19:05.000Z",
         "error": null
       },
@@ -79660,7 +79657,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 362,
+      "duration": 220,
       "dns": {
         "ns": [
           "amos.ns.cloudflare.com",
@@ -79834,7 +79831,7 @@
       "status": 301,
       "ok": false,
       "alive": false,
-      "duration": 259,
+      "duration": 228,
       "dns": {
         "ns": [
           "colette.ns.cloudflare.com",
@@ -79892,15 +79889,15 @@
       "status": 301,
       "ok": false,
       "alive": false,
-      "duration": 174,
+      "duration": 127,
       "dns": {
         "ns": [
           "elisabeth.ns.cloudflare.com",
           "maxim.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
@@ -79950,7 +79947,7 @@
       "status": 301,
       "ok": false,
       "alive": false,
-      "duration": 228,
+      "duration": 292,
       "dns": {
         "ns": [
           "carter.ns.cloudflare.com",
@@ -80008,7 +80005,7 @@
       "status": 301,
       "ok": false,
       "alive": false,
-      "duration": 241,
+      "duration": 170,
       "dns": {
         "ns": [
           "gannon.ns.cloudflare.com",
@@ -80066,15 +80063,15 @@
       "status": 301,
       "ok": false,
       "alive": false,
-      "duration": 200,
+      "duration": 122,
       "dns": {
         "ns": [
           "lochlan.ns.cloudflare.com",
           "ollie.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.155.145",
-          "104.21.90.99"
+          "104.21.90.99",
+          "172.67.155.145"
         ],
         "ok": true,
         "error": null
@@ -80124,7 +80121,7 @@
       "status": 301,
       "ok": false,
       "alive": false,
-      "duration": 328,
+      "duration": 247,
       "dns": {
         "ns": [
           "ashton.ns.cloudflare.com",
@@ -80182,15 +80179,15 @@
       "status": 301,
       "ok": false,
       "alive": false,
-      "duration": 283,
+      "duration": 200,
       "dns": {
         "ns": [
           "pedro.ns.cloudflare.com",
           "sloan.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
@@ -80482,7 +80479,7 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 196,
+      "duration": 298,
       "dns": {
         "ns": [
           "gannon.ns.cloudflare.com",
@@ -80496,7 +80493,7 @@
         "error": null
       },
       "ssl": {
-        "daysLeft": 39,
+        "daysLeft": 38,
         "validTo": "2027-01-22T04:12:52.000Z",
         "error": null
       },
@@ -80880,21 +80877,21 @@
       "status": 200,
       "ok": true,
       "alive": true,
-      "duration": 398,
+      "duration": 188,
       "dns": {
         "ns": [
           "karina.ns.cloudflare.com",
           "randy.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
       },
       "ssl": {
-        "daysLeft": 45,
+        "daysLeft": 44,
         "validTo": "2027-01-28T06:29:27.000Z",
         "error": null
       },
@@ -81211,7 +81208,7 @@
       "status": 436,
       "ok": false,
       "alive": false,
-      "duration": 431,
+      "duration": 312,
       "dns": {
         "ns": [
           "ns1.dnsowl.com",
@@ -81364,7 +81361,7 @@
       "status": 436,
       "ok": false,
       "alive": false,
-      "duration": 288,
+      "duration": 486,
       "dns": {
         "ns": [
           "ns1.dnsowl.com",
@@ -81690,12 +81687,12 @@
       "status": "ERROR",
       "ok": false,
       "alive": false,
-      "duration": 10069,
+      "duration": 10068,
       "dns": {
         "ns": [
           "ina2.registrar.eu",
-          "ina3.registrar.eu",
-          "ina1.registrar.eu"
+          "ina1.registrar.eu",
+          "ina3.registrar.eu"
         ],
         "a": [
           "185.53.179.136"
@@ -81857,7 +81854,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 380,
+      "duration": 300,
       "dns": {
         "ns": [
           "lochlan.ns.cloudflare.com",
@@ -82044,12 +82041,12 @@
       "status": "ERROR",
       "ok": false,
       "alive": false,
-      "duration": 10075,
+      "duration": 10059,
       "dns": {
         "ns": [
-          "ina2.registrar.eu",
           "ina3.registrar.eu",
-          "ina1.registrar.eu"
+          "ina1.registrar.eu",
+          "ina2.registrar.eu"
         ],
         "a": [
           "185.53.179.136"
@@ -82416,7 +82413,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 497,
+      "duration": 529,
       "dns": {
         "ns": [
           "ashton.ns.cloudflare.com",
@@ -82605,15 +82602,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 492,
+      "duration": 359,
       "dns": {
         "ns": [
           "ashton.ns.cloudflare.com",
           "paloma.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
@@ -82792,15 +82789,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 468,
+      "duration": 512,
       "dns": {
         "ns": [
           "carter.ns.cloudflare.com",
           "liberty.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.47.178",
-          "172.67.149.126"
+          "172.67.149.126",
+          "104.21.47.178"
         ],
         "ok": true,
         "error": null
@@ -82979,15 +82976,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 397,
+      "duration": 362,
       "dns": {
         "ns": [
           "karina.ns.cloudflare.com",
           "randy.ns.cloudflare.com"
         ],
         "a": [
-          "172.67.159.106",
-          "104.21.58.118"
+          "104.21.58.118",
+          "172.67.159.106"
         ],
         "ok": true,
         "error": null
@@ -83166,15 +83163,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 374,
+      "duration": 219,
       "dns": {
         "ns": [
           "amos.ns.cloudflare.com",
           "sara.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.16.1",
-          "104.21.32.1"
+          "104.21.32.1",
+          "104.21.16.1"
         ],
         "ok": true,
         "error": null
@@ -83228,7 +83225,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 191,
+      "duration": 202,
       "dns": {
         "ns": [
           "autumn.ns.cloudflare.com",
@@ -83290,15 +83287,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 306,
+      "duration": 296,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
           "will.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.48.252",
-          "172.67.157.26"
+          "172.67.157.26",
+          "104.21.48.252"
         ],
         "ok": true,
         "error": null
@@ -83352,15 +83349,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 235,
+      "duration": 359,
       "dns": {
         "ns": [
           "buck.ns.cloudflare.com",
           "diana.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.66.61",
-          "172.67.201.133"
+          "172.67.201.133",
+          "104.21.66.61"
         ],
         "ok": true,
         "error": null
@@ -83414,7 +83411,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 384,
+      "duration": 369,
       "dns": {
         "ns": [
           "riya.ns.cloudflare.com",
@@ -83476,15 +83473,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 304,
+      "duration": 387,
       "dns": {
         "ns": [
           "autumn.ns.cloudflare.com",
           "tom.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
@@ -83538,7 +83535,7 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 310,
+      "duration": 252,
       "dns": {
         "ns": [
           "autumn.ns.cloudflare.com",
@@ -83600,15 +83597,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 191,
+      "duration": 561,
       "dns": {
         "ns": [
           "liberty.ns.cloudflare.com",
           "rohin.ns.cloudflare.com"
         ],
         "a": [
-          "104.21.2.214",
-          "172.67.129.182"
+          "172.67.129.182",
+          "104.21.2.214"
         ],
         "ok": true,
         "error": null
@@ -83662,15 +83659,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 355,
+      "duration": 371,
       "dns": {
         "ns": [
           "imani.ns.cloudflare.com",
           "will.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.97.3",
-          "188.114.96.3"
+          "188.114.96.3",
+          "188.114.97.3"
         ],
         "ok": true,
         "error": null
@@ -83724,15 +83721,15 @@
       "status": 302,
       "ok": false,
       "alive": true,
-      "duration": 299,
+      "duration": 218,
       "dns": {
         "ns": [
           "autumn.ns.cloudflare.com",
           "tom.ns.cloudflare.com"
         ],
         "a": [
-          "188.114.96.3",
-          "188.114.97.3"
+          "188.114.97.3",
+          "188.114.96.3"
         ],
         "ok": true,
         "error": null
